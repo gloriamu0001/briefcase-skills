@@ -20,15 +20,21 @@ Frame the real question. Decide what to skip. Test your hunch. Find what your no
 
 ## Why Briefcase
 
-Ask an AI assistant for help with a messy problem and it usually does one of three things. It answers the question you asked instead of the one that matters. It agrees with your plan. It writes a polished message that hides the point in paragraph three.
+AI can now do almost any task to an averagely good level. Doing it excellently still takes expertise. Briefcase packages seven moves from consulting practice, so your assistant frames the question before it answers, marks its guesses, and puts the ask first.
 
-Briefcase gives the assistant the moves a good consultant would make instead. Each skill does one move, works on its own, and starts when your request fits it. You don't need to learn any method first. Describe your problem in your own words.
+Each skill does one move, works on its own, and starts when your request fits it. You don't need to learn any method first. Describe your problem in your own words.
 
 ## See the difference
 
-<!-- BEFORE-AFTER: filled in from real runs; see docs/examples.md -->
+Same request, same model (Claude Opus 5.5), fresh session: once on its own, once with the skill.
 
-Same request, same model, fresh session: once without a skill, once with it. Full replies are in [docs/examples.md](docs/examples.md).
+| The request | Claude on its own | Claude with Briefcase |
+| --- | --- | --- |
+| **"My manager wants a plan to fix adoption of our HR assistant. Where do I start?"** | Diagnoses first, then a table of five causes and fixes, a December timing push and a four-part plan (720 words) | `briefcase-frame`: the one question the plan must answer, tied to the manager's decision, split into six stages, each with the data that answers it (489 words) |
+| **"Is our plan to launch a $29 paid tier and fund two hires from it ready?"** | "Not yet", with typical conversion rates and salary costs stated as facts, plus marketing tips | `briefcase-stress-test`: verdict "Revise", each weak line of the plan quoted, an early warning sign and a stop rule for each way it could fail, guessed numbers marked |
+| **"Clean up this update to leadership"** (a delay and an $18k request buried at the end) | Leads with the news, but as a memo with headings, bullets and "[complete / on track]" placeholders | `briefcase-communicate`: a plain email whose first sentence asks for approval and states the delay, plus what the writer still needs to add |
+
+Plain Claude is already good, and it avoided the obvious mistake in all three cases. Briefcase changes the focus and discipline of the reply. Full replies, one run each: [docs/examples.md](docs/examples.md).
 
 ## The seven skills
 
