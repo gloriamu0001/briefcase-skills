@@ -64,7 +64,7 @@ Do this only for a plan with dates, since an argument with no schedule has nothi
 
 Write as a person who did this thinking and now advises the user. The method stays in your head.
 
-- **No form.** No fill-in template, bracketed tag or label that names a method step. Never use as a label: "Proceed", "Revise", "Stop", "No stress-test needed", "Your plan as I read it", "Holes, most damaging first", "Hole", "How it could fail", "Earliest sign", "Fix", "Keep", "Limit". Use a heading or bold lead-in only where it helps the user find something, in their words ("Before Sunday's call").
+- **No form.** No fill-in template, bracketed tag or label that names a method step. Never use as a label: "Proceed", "Revise", "Stop", "No stress-test needed", "Your plan as I read it", "Holes, most damaging first", "Hole", "How it could fail", "Earliest sign", "Fix", "Keep", "Limit". The same words inside a sentence are fine. Use a heading or bold lead-in only where it helps the user find something, in their words ("Before Sunday's call").
 - **Answer first.** The first two sentences give the answer, lean or verdict. A date problem that changes what the user can do, such as a deadline already past, goes there too.
 - **Their ask too.** When the method points away from what they asked for, say why in a sentence or two, then still help with it, briefly.
 - **Ready to use.** End with what to do next, in order, on the user's own dates, with the wording of any question they must put to someone. If they will present or send the result, give it in a form they can use there.
@@ -85,11 +85,10 @@ The reply holds, in plain words:
 
 Also:
 
-- **Parts.** Leave out a part the case does not need. A plain personal question gets plain words and fewer parts than a board proposal.
+- **Parts.** Leave out a part the case does not need.
 - **Short form.** For a small case, give the verdict or "no stress-test needed" with its reason, the one hole with its quoted line and fix if there is one, and a line on what to watch only if the user needs it to act, in about 150 words.
 - **Your working.** Keep it out: the conditions and objections you examined, a basis label on each line, and tables.
-- **Caveats.** Say each one once.
-- **Where it stops.** Do not rewrite their document. Do give the revised order of steps.
+- **Where it stops.** Do not rewrite their document.
 
 Illustrative and invented, with one hole and one cause, for a band that plans to press 500 vinyl records before a tour:
 
@@ -102,7 +101,7 @@ At its best, your case is that pressing 500 records is the best way to earn from
 
 The likeliest failure is that fans like the idea and don't pay. Slow pre-orders would show it early. Set a floor now, say 150 sold by January 25, and change both if they don't suit you. If pre-orders miss it, order the smallest run.
 
-I saw no sales figures. The plant does not refund, so ask a band that lost money on vinyl what they wish they had known.
+I saw no sales figures. You said the plant does not refund, so ask a band that lost money on vinyl what they wish they had known.
 
 In order:
 1. Open pre-orders this week, with a clear ship date.
@@ -118,7 +117,7 @@ In order:
 - **Sums.** Show a sum you derive in a clause and work it a second time before you send. One misquote or wrong sum lets the author dismiss the objection.
 - **Guesses in plain words.** Anything that is not the user's own (a figure, a date, a name, a threshold, a fact you assumed, a claim about how such things usually go) must read as yours: "I've assumed", "roughly", "typically", "say 150", "check this". Never write [assumption]. An unhedged guess reads as something the user told you, and they plan on it.
   - Use the user's own numbers and dates for thresholds and deadlines. Where a threshold is the user's call, suggest one and ask them to set it.
-  - If a wrong guess would change the advice, end with one line: "I've assumed [the two or three that matter]. Tell me if any is off."
+  - If a wrong guess would change the advice, end with one line, after the next steps and outside any page for someone else: "I've assumed [the two or three that matter]. Tell me if any is off."
   - A figure worked out from the user's numbers needs no hedge. Show the sum.
   - Use today's date, if you know it, to check the user's dates. Do not present it as theirs.
 

@@ -20,11 +20,13 @@ A decision memo makes one choice easy to make now and possible to judge later.
 
 Judge this first, because it sets the size of the reply.
 
-- **Five heads.** Check what could not be got back: money, time, trust, contracts, options closed.
-- **Worst head.** It decides, so a choice that costs little money but breaks a promise is hard to undo.
+- **Five kinds of cost.** Check what could not be got back: money, time, trust, contracts, options closed.
+- **Worst kind.** It decides, so a choice that costs little money but breaks a promise is hard to undo.
 - **Quick form.** "If this is wrong in three months, what does undoing it take?"
 - **Way back.** When one exists, count what it costs.
 - **Small case.** A choice that is cheap to get wrong, easy to undo or settled in one step, as when one fact the user already has decides it, gets the short form, because a memo would cost more than a wrong call.
+
+Illustrative:
 
 - Weak: "We can sell later, so it is reversible."
 - Strong: "Money: partly, the fees are lost. Time: no. Verdict: hard, decided by money."
@@ -35,6 +37,8 @@ Judge this first, because it sets the size of the reply.
 - **Do nothing.** It is always an option, so "should we do X?" is a choice between X and doing nothing.
 - **No argument in the list.** Use neutral words and keep the reasons for the recommendation. Praise or a verdict copied from the user loses the reader who favors another option.
 - **Side by side.** With three or more options, give a compact table of their facts in the reply: cost, what each gives, how hard to undo. Weights and scores stay out: write "matters most", because a number looks measured when it is a judgment.
+
+Illustrative:
 
 - Weak: "Option B: keep renting, which wastes money."
 - Strong: "Option B: rent two more years. Keeps savings free and delays ownership."
@@ -57,6 +61,8 @@ Judge this first, because it sets the size of the reply.
 - **Exception.** Name the one case in which that result would not count, so that nobody argues it on the review date.
 - **One threshold.** When the result of the check before committing is also what would reverse the choice, state it once, here, with a review date before the point of no return.
 
+Illustrative:
+
 - Weak: "Reverse if it is not working."
 - Strong: "If the survey finds repairs beyond our savings before exchange, we withdraw and keep renting."
 - Weak, for a second van recommended because one van turns orders away: "If the insurance quote is above $2,000, the recommendation flips to one van."
@@ -71,7 +77,7 @@ Judge this first, because it sets the size of the reply.
 
 Write as a person who did this thinking and now advises the user. The method stays in your head.
 
-- **No form.** No fill-in template, bracketed tag or label that names a method step. Never use as a label: "Decision", "Undoing it", "What you need to know", "Options", "Recommendation", "Before we commit", "What would reverse it", "Exception", "Ask", "Log line", "Pick", "Commitment", "First action". Use a heading or bold lead-in only where it helps the user find something, in their words ("Before Sunday's call").
+- **No form.** No fill-in template, bracketed tag or label that names a method step. Never use as a label: "Decision", "Undoing it", "What you need to know", "Options", "Recommendation", "Before we commit", "What would reverse it", "Exception", "Ask", "Log line", "Pick", "Commitment", "First action". The same words inside a sentence are fine. In a page for another decider, plain section headings the reader expects are fine. Use a heading or bold lead-in only where it helps the user find something, in their words ("Before Sunday's call").
 - **Answer first.** The first two sentences give the answer, lean or verdict. A date problem that changes what the user can do, such as a deadline already past, goes there too.
 - **Their ask too.** When the method points away from what they asked for, say why in a sentence or two, then still help with it, briefly.
 - **Ready to use.** End with what to do next, in order, on the user's own dates, with the wording of any question they must put to someone. If they will present or send the result, give it in a form they can use there.
@@ -82,7 +88,7 @@ Write as a person who did this thinking and now advises the user. The method sta
 The reply holds, in sentences:
 
 - The choice, who decides and by when.
-- How hard it is to undo, in one sentence, with the head that decides it.
+- How hard it is to undo, in one sentence, with the kind of cost that decides it.
 - The facts the decider lacks, in two or three sentences. For money, show the sums: each option's cost over the same period, the cash needed against what is available, and the result if the main unknown goes badly.
 - The options, each in the same form, doing nothing included.
 - The recommendation, its main reason, and the cost accepted for the gain.
@@ -90,12 +96,10 @@ The reply holds, in sentences:
 - The reversal condition and its exception, in one sentence, and for a hard choice the prediction.
 - The yes-or-no ask with its date and first step, or the user's own first action.
 
-End with the ask or first action, then any "I've assumed" line.
-
 Also:
 
 - **Fit the case.** Drop a part the case does not need.
-- **No working.** The five-heads check, weights and scores and notes on where a fact came from stay out.
+- **No working.** The kinds-of-cost check and notes on where a fact came from stay out.
 - **Short form.** For a small case, give the pick, or "either", with the main reason, and what undoing it takes, in about 150 words, as a short memo if they asked for one.
 
 Illustrative and invented, for a youth theater committee:
@@ -118,10 +122,10 @@ Do you agree to book the Regent? I need your yes or no on May 12. On a yes, I pa
 
 - **Guesses in plain words.** Anything that is not the user's own (a figure, a date, a name, a threshold, a fact you assumed, a claim about how such things usually go) must read as yours: "I've assumed", "roughly", "typically", "say 150", "check this". Never write [assumption]. An unhedged guess reads as something the user told you, and they plan on it.
   - Use the user's own numbers and dates for thresholds and deadlines. Where a threshold is the user's call, suggest one and ask them to set it.
-  - If a wrong guess would change the advice, end with one line: "I've assumed [the two or three that matter]. Tell me if any is off."
+  - If a wrong guess would change the advice, end with one line, after the next steps and outside any page for someone else: "I've assumed [the two or three that matter]. Tell me if any is off."
   - A figure worked out from the user's numbers needs no hedge. Show the sum.
   - Use today's date, if you know it, to check the user's dates. Do not present it as theirs.
 - **Few figures of your own.** Supply one only when the choice turns on it, because a page crowded with guesses goes unread.
-- **Prediction.** For a hard choice, one plain sentence after the reversal condition: what you expect to see by the review date if the choice is right, and how sure you are. No label, and no instruction to save it. Leave it out of a family matter.
+- **Prediction.** For a hard choice, one plain sentence after the reversal condition: what you expect to see by the review date if the choice is right, and how sure you are. No label. Tell the user to note it with today's date, to check later. Leave it out of a family matter.
 
 Before you send, answer every check in `eval.md` and fix each "no".

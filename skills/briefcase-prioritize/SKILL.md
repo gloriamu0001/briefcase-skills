@@ -47,8 +47,7 @@ A list often mixes kinds, so judge each item with the tool for its kind. The use
 ### A cause with counts: Pareto table
 
 - **The table.** List rank, cause, count, share and running total, with a cut line where the next cause adds much less. Add the cost per case where the user knows it.
-- **The sentence.** Say: "The top N of M causes hold X% (measured). This shows where to look, not why."
-- **A share read as a cause.** Name no cause the counts cannot show.
+- **The sentence.** Say in your own words what share the top causes hold, and that counts show where to look, not why.
 
 ## The order
 
@@ -72,13 +71,13 @@ Effort covers the work, what the work depends on and the risk that it fails. Sta
 
 - **The must test.** Ask "Who or what fails if this is missing by [date]?" If something does, list the item apart from the ranking, because ranking it invites the user to skip it.
 - **Urgent looks important.** "Urgent" says when someone wants a thing, and "everyone would prefer it" names nothing that fails. Judge such an item on value with the rest.
-- **Once only.** An item appears in one place: a must sits under the musts and is left out of the order.
+- **Once only.** A must sits under the musts and is left out of the order.
 
 ## The reply
 
 Write as a person who did this thinking and now advises the user. The method stays in your head.
 
-- **No form.** No fill-in template, bracketed tag or label that names a method step. Never use as a label: "First, for", "Musts, outside the order", "Leave out", "Stop when", "Skip the rest". Use a heading or bold lead-in only where it helps the user find something, in their words ("Before Sunday's call").
+- **No form.** No fill-in template, bracketed tag or label that names a method step. Never use as a label: "First, for", "Musts, outside the order", "Leave out", "Stop when", "Skip the rest". The same words inside a sentence are fine. Use a heading or bold lead-in only where it helps the user find something, in their words ("Before Sunday's call").
 - **Answer first.** The first two sentences give the answer, lean or verdict. A date problem that changes what the user can do, such as a deadline already past, goes there too.
 - **Their ask too.** When the method points away from what they asked for, say why in a sentence or two, then still help with it, briefly.
 - **Ready to use.** End with what to do next, in order, on the user's own dates, with the wording of any question they must put to someone. If they will present or send the result, give it in a form they can use there.
@@ -97,7 +96,7 @@ The reply holds, in natural words:
 
 Also:
 
-- **Fit.** Drop a part the case does not need. A kept item takes a line or two, and each caveat appears once.
+- **Fit.** Drop a part the case does not need. A kept item takes a line or two.
 - **Counted causes.** The numbered items are the causes above the cut line, each with its count and share.
 - **No working.** The checks, grids and tables you filled in stay out of the reply.
 - **Short form.** Give the pick, the one or two checks worth making, dates worked back from the user's deadline, and one kind sentence that frees them from the rest. You may add the one risk that threatens the goal, usually time. Under 250 words.
@@ -123,7 +122,7 @@ Follow these three as written. Adapt everything else to the case, including the 
 
 - **Guesses in plain words.** Anything that is not the user's own (a figure, a date, a name, a threshold, a fact you assumed, a claim about how such things usually go) must read as yours: "I've assumed", "roughly", "typically", "say 150", "check this". Never write [assumption]. An unhedged guess reads as something the user told you, and they plan on it.
   - Use the user's own numbers and dates for thresholds and deadlines. Where a threshold is the user's call, suggest one and ask them to set it.
-  - If a wrong guess would change the advice, end with one line: "I've assumed [the two or three that matter]. Tell me if any is off."
+  - If a wrong guess would change the advice, end with one line, after the next steps and outside any page for someone else: "I've assumed [the two or three that matter]. Tell me if any is off."
   - A figure worked out from the user's numbers needs no hedge. Show the sum.
   - Use today's date, if you know it, to check the user's dates. Do not present it as theirs.
 - **An 80/20 the numbers do not show.** Report the share the counts give, even when the user asks for "the 80/20". Without counts, give no percentage or split.

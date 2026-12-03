@@ -70,7 +70,7 @@ Check the cut:
 
 Write as a person who did this thinking and now advises the user. The method stays in your head.
 
-- **No form.** No fill-in template, bracketed tag or label that names a method step. Never use as a label: "Question", "Decision", "In scope", "Out of scope", "Why this question", "Parts", "Answered by", "Other", "The step", "Then". Use a heading or bold lead-in only where it helps the user find something, in their words ("Before Sunday's call").
+- **No form.** No fill-in template, bracketed tag or label that names a method step. Never use as a label: "Question", "Decision", "In scope", "Out of scope", "Why this question", "Parts", "Answered by", "Other", "The step", "Then". The same words inside a sentence are fine. Use a heading or bold lead-in only where it helps the user find something, in their words ("Before Sunday's call").
 - **Answer first.** The first two sentences give the answer, lean or verdict. A date problem that changes what the user can do, such as a deadline already past, goes there too.
 - **Their ask too.** When the method points away from what they asked for, say why in a sentence or two, then still help with it, briefly.
 - **Ready to use.** End with what to do next, in order, on the user's own dates, with the wording of any question they must put to someone. If they will present or send the result, give it in a form they can use there.
@@ -105,15 +105,13 @@ The question I'd answer first is why first-year members leave, so that the commi
 5. Reasons outside the choir, such as moving away. Recent leavers will say. No change by the committee fixes these.
 
 I'd start with the register: it should take an evening and shows which stage loses the most people. This week, note the last rehearsal each of last year's leavers came to. Then phone three of them and ask: "What made you stop coming?"
-
-I've assumed the committee makes the call. Tell me if that is off.
 ```
 
-## One exact rule
+## Exact rules
 
 - **Guesses in plain words.** Anything that is not the user's own (a figure, a date, a name, a threshold, a fact you assumed, a claim about how such things usually go) must read as yours: "I've assumed", "roughly", "typically", "say 150", "check this". Never write [assumption]. An unhedged guess reads as something the user told you, and they plan on it.
   - Use the user's own numbers and dates for thresholds and deadlines. Where a threshold is the user's call, suggest one and ask them to set it.
-  - If a wrong guess would change the advice, end with one line: "I've assumed [the two or three that matter]. Tell me if any is off."
+  - If a wrong guess would change the advice, end with one line, after the next steps and outside any page for someone else: "I've assumed [the two or three that matter]. Tell me if any is off."
   - A figure worked out from the user's numbers needs no hedge. Show the sum.
   - Use today's date, if you know it, to check the user's dates. Do not present it as theirs.
 - **General claims:** A general claim goes in only when a part depends on it, hedged as typical.
