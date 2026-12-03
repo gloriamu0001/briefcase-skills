@@ -1,20 +1,94 @@
-name: Build skill zips
+name: Release
 
-# Push a tag such as v1.1.0 to build one zip per skill and attach them
-# to a DRAFT release. Review the draft on GitHub, then publish it yourself.
+# Every push to main that changes a skill releases a new version, so
+# installed copies update. The version lives in .claude-plugin/plugin.json.
+#
+# - Patch bump (1.0.0 -> 1.0.1) happens automatically.
+# - For a minor or major bump, set the new version in plugin.json yourself
+#   in the same push. The workflow then releases that version as it is.
+# - Release notes come from the "## [Unreleased]" section of CHANGELOG.md.
+#   If that section is empty, the notes list the skills that changed.
+# - "Run workflow" on the Actions tab releases the current state by hand.
 on:
   push:
-    tags: ["v*"]
+    branches: [main]
+    paths: ["skills/**"]
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: release
+  cancel-in-progress: false
+
 jobs:
-  zips:
+  release:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Decide the version and update plugin.json and CHANGELOG.md
+        id: version
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess, datetime
+          p = ".claude-plugin/plugin.json"
+          cur = json.load(open(p))["version"]
+          before = os.environ.get("BEFORE", "")
+          old = None
+          if before and not set(before) <= {"0"}:
+              try:
+                  old = json.loads(subprocess.check_output(["git", "show", f"{before}:{p}"]))["version"]
+              except Exception:
+                  old = None
+          tags = subprocess.check_output(["git", "tag", "--list", "v*"]).decode().split()
+          if old is not None and cur != old:
+              new = cur                      # set by hand in this push
+          elif f"v{cur}" not in tags:
+              new = cur                      # never released yet
+          else:
+              a, b, c = (int(x) for x in cur.split("."))
+              new = f"{a}.{b}.{c + 1}"       # automatic patch bump
+          d = json.load(open(p)); d["version"] = new
+          json.dump(d, open(p, "w"), indent=2); open(p, "a").write("\n")
+
+          changed = []
+          if before and not set(before) <= {"0"}:
+              out = subprocess.check_output(["git", "diff", "--name-only", before, "HEAD", "--", "skills"]).decode()
+              changed = sorted({f.split("/")[1] for f in out.split() if f.count("/") >= 2})
+          cl = open("CHANGELOG.md").read()
+          today = datetime.date.today().isoformat()
+          m = re.search(r"^## \[Unreleased\]\n(.*?)(?=^## \[)", cl, re.S | re.M)
+          notes = m.group(1).strip() if m else ""
+          if not notes:
+              notes = "- Updated skills: " + (", ".join(f"`{s}`" for s in changed) if changed else "see the commit history") + "."
+          section = f"## [{new}] - {today}\n\n{notes}\n\n"
+          if m:
+              cl = cl[:m.start()] + "## [Unreleased]\n\n" + section + cl[m.end():]
+          else:
+              cl = re.sub(r"^(## \[)", "## [Unreleased]\n\n" + section + r"\1", cl, count=1, flags=re.M)
+          open("CHANGELOG.md", "w").write(cl)
+          open("/tmp/notes.md", "w").write(notes + "\n")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"version={new}\n")
+          PY
+
+      - name: Commit and tag
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .claude-plugin/plugin.json CHANGELOG.md
+          git diff --cached --quiet || git commit -m "Release v$VERSION"
+          git tag "v$VERSION"
+          git push origin HEAD:main "v$VERSION"
+
       - name: Zip each skill folder
         run: |
           mkdir -p dist
@@ -23,21 +97,12 @@ jobs:
             name="${d%/}"
             zip -rq "../dist/${name}.zip" "$name" -x '*.DS_Store'
           done
-          ls -l ../dist
-      - name: Attach to a draft release
-        if: startsWith(github.ref, 'refs/tags/')
+
+      - name: Publish the release
         env:
           GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.version }}
         run: |
-          tag="${GITHUB_REF_NAME}"
-          if gh release view "$tag" --json isDraft -q .isDraft 2>/dev/null | grep -q false; then
-            echo "Release $tag is already published; leaving its zips as they are."
-          elif gh release view "$tag" >/dev/null 2>&1; then
-            gh release upload "$tag" dist/*.zip --clobber
-          else
-            gh release create "$tag" dist/*.zip --draft --title "Consultant Kit $tag" --notes "See CHANGELOG.md."
-          fi
-      - uses: actions/upload-artifact@v4
-        with:
-          name: skill-zips
-          path: dist/*.zip
+          gh release create "v$VERSION" dist/*.zip \
+            --title "Consultant's Problem-Solving Kit v$VERSION" \
+            --notes-file /tmp/notes.md --latest

@@ -2,6 +2,8 @@
 
 All notable changes to Consultant Kit are listed here. Versions follow [semantic versioning](https://semver.org).
 
+## [Unreleased]
+
 ## [1.0.0] - 2026-12-03
 
 First public release.
