@@ -1,0 +1,4 @@
+interface:
+  display_name: "/briefcase-decide"
+  short_description: "Write a one-page memo that gets a choice made."
+  default_prompt: "Use /briefcase-decide on this choice: which option do I take, what would reverse it, and what do I ask for?"

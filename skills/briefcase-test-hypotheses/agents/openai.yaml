@@ -1,0 +1,4 @@
+interface:
+  display_name: "/briefcase-test-hypotheses"
+  short_description: "Find the cheapest test that could prove your answer wrong."
+  default_prompt: "Use /briefcase-test-hypotheses on this answer: what must be true for it to stand, and what result would make me drop it?"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "/briefcase-frame"
+  short_description: "Turn a vague problem into one answerable question."
+  default_prompt: "Use /briefcase-frame on this problem: what is the one question to answer, what is in scope, and what are its parts?"
