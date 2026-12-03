@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Briefcase: problem-solving skills for your AI assistant</title>
+<title>Consultant's Problem-Solving Kit: problem-solving skills for your AI assistant</title>
 <meta name="description" content="Seven problem-solving moves from consulting practice, packaged as skills for Claude and other AI assistants. Free, open, and installable in a few clicks.">
-<meta property="og:title" content="Briefcase: problem-solving skills for your AI assistant">
+<meta property="og:title" content="Consultant's Problem-Solving Kit: problem-solving skills for your AI assistant">
 <meta property="og:description" content="Frame the real question, decide what to skip, test your hunch, stress-test your plan, write the memo. Seven skills for Claude and other assistants.">
-<meta property="og:image" content="https://gloriamu0001.github.io/briefcase-skills/social-preview.png">
+<meta property="og:image" content="https://gloriamu0001.github.io/consultant-kit/social-preview.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -45,7 +45,7 @@
   .top a { text-decoration: none; opacity: .85; }
   .top a:hover { opacity: 1; text-decoration: underline; }
   .handle { width: 7.5rem; height: 2.4rem; border: 6px solid var(--brass); border-bottom: 0; border-radius: 1.2rem 1.2rem 0 0; margin: 3.5rem 0 0; }
-  h1 { font: 400 clamp(3.2rem, 9vw, 6.5rem)/0.95 var(--serif); margin: .35rem 0 0; letter-spacing: -0.01em; }
+  h1 { font: 400 clamp(2.4rem, 6.2vw, 4.6rem)/1.02 var(--serif); max-width: 14ch; margin: .35rem 0 0; letter-spacing: -0.01em; }
   .clasp { display: flex; align-items: center; gap: .9rem; margin: 1.6rem 0 1.8rem; }
   .clasp span { display: block; height: 4px; background: var(--brass); flex: 0 0 4.5rem; }
   .clasp i { display: block; width: 1.1rem; height: 1.6rem; border: 3px solid var(--brass); border-radius: 3px; }
@@ -108,14 +108,14 @@
 <header class="case">
   <div class="wrap">
     <nav class="top" aria-label="Site">
-      <strong>Briefcase</strong>
-      <a href="https://github.com/gloriamu0001/briefcase-skills">View on GitHub</a>
+      <strong>Consultant Kit</strong>
+      <a href="https://github.com/gloriamu0001/consultant-kit">View on GitHub</a>
     </nav>
     <div class="handle" aria-hidden="true"></div>
-    <h1>Briefcase</h1>
+    <h1>Consultant&rsquo;s Problem&#8209;Solving&nbsp;Kit</h1>
     <div class="clasp" aria-hidden="true"><span></span><i></i><span></span></div>
     <p class="lede">Seven problem-solving moves from consulting practice, packaged as skills for your AI assistant.</p>
-    <p class="sub">AI can do almost anything to an averagely good level. Doing it excellently still takes expertise. Briefcase gives your assistant the moves a good consultant makes. Free and open.</p>
+    <p class="sub">AI can do almost anything to an averagely good level. Doing it excellently still takes expertise. Consultant Kit gives your assistant the moves a good consultant makes. Free and open.</p>
     <div class="actions">
       <a class="btn btn-brass" href="#install">Install in Claude</a>
       <a class="btn btn-line" href="#skills">See the seven skills</a>
@@ -146,49 +146,49 @@
           <div class="sheet-grid">
             <div><h3>When you say</h3><p class="say">"Our AI pilot works in demos but nobody uses it. My manager wants a plan. Where do I start?"</p></div>
             <div><h3>You get</h3><p class="get">The one question whose answer would settle the decision, what is in and out of scope, and the parts to work through, each with what would answer it.</p></div>
-            <p class="file">Skill file: <code>briefcase-frame</code></p>
+            <p class="file">Skill file: <code>consultant-kit-frame</code></p>
           </div>
         </div>
         <div class="sheet" role="tabpanel" id="p-prioritize" aria-labelledby="tab-prioritize" style="--tabc:var(--t2)" hidden>
           <div class="sheet-grid">
             <div><h3>When you say</h3><p class="say">"My team wants to build twenty things next quarter. What do we do first?"</p></div>
             <div><h3>You get</h3><p class="get">What to start first, what to leave out on purpose, and when to stop, ranked by what each item would change.</p></div>
-            <p class="file">Skill file: <code>briefcase-prioritize</code></p>
+            <p class="file">Skill file: <code>consultant-kit-prioritize</code></p>
           </div>
         </div>
         <div class="sheet" role="tabpanel" id="p-test" aria-labelledby="tab-test" style="--tabc:var(--t3)" hidden>
           <div class="sheet-grid">
             <div><h3>When you say</h3><p class="say">"I think customers churn because onboarding is too long. How do I check before we rebuild it?"</p></div>
             <div><h3>You get</h3><p class="get">The two or three things that must be true for your hunch to hold, and the cheapest tests that could prove it wrong, with the result that would kill it fixed in advance.</p></div>
-            <p class="file">Skill file: <code>briefcase-test-hypotheses</code></p>
+            <p class="file">Skill file: <code>consultant-kit-test-hypotheses</code></p>
           </div>
         </div>
         <div class="sheet" role="tabpanel" id="p-synth" aria-labelledby="tab-synth" style="--tabc:var(--t4)" hidden>
           <div class="sheet-grid">
             <div><h3>When you say</h3><p class="say">"Here are notes from twelve customer interviews. What do they mean for our pricing decision?"</p></div>
             <div><h3>You get</h3><p class="get">Which way the material points, in at most three claims, each with its evidence and what it means for your choice. Not a summary.</p></div>
-            <p class="file">Skill file: <code>briefcase-synthesize</code></p>
+            <p class="file">Skill file: <code>consultant-kit-synthesize</code></p>
           </div>
         </div>
         <div class="sheet" role="tabpanel" id="p-stress" aria-labelledby="tab-stress" style="--tabc:var(--t5)" hidden>
           <div class="sheet-grid">
             <div><h3>When you say</h3><p class="say">"Poke holes in this launch plan before I send it to the board."</p></div>
             <div><h3>You get</h3><p class="get">The guesses the plan leans on, how it would fail, at most three holes with a fix for each, and a verdict: proceed, revise or stop.</p></div>
-            <p class="file">Skill file: <code>briefcase-stress-test</code></p>
+            <p class="file">Skill file: <code>consultant-kit-stress-test</code></p>
           </div>
         </div>
         <div class="sheet" role="tabpanel" id="p-decide" aria-labelledby="tab-decide" style="--tabc:var(--t6)" hidden>
           <div class="sheet-grid">
             <div><h3>When you say</h3><p class="say">"Help me write up whether we hire a contractor or delay the launch, for my VP."</p></div>
             <div><h3>You get</h3><p class="get">A one-page decision memo with fair options, one recommendation, and the result that would show it was wrong.</p></div>
-            <p class="file">Skill file: <code>briefcase-decide</code></p>
+            <p class="file">Skill file: <code>consultant-kit-decide</code></p>
           </div>
         </div>
         <div class="sheet" role="tabpanel" id="p-comm" aria-labelledby="tab-comm" style="--tabc:var(--t7)" hidden>
           <div class="sheet-grid">
             <div><h3>When you say</h3><p class="say">"Clean up this update to leadership. It has a delay and a budget ask in it."</p></div>
             <div><h3>You get</h3><p class="get">A message where the reader knows from the first lines what you ask and any bad news, with the rest in the order they need it.</p></div>
-            <p class="file">Skill file: <code>briefcase-communicate</code></p>
+            <p class="file">Skill file: <code>consultant-kit-communicate</code></p>
           </div>
         </div>
       </div>
@@ -207,23 +207,23 @@
           <p class="who">claude.ai, Claude Desktop or Cowork. No terminal.</p>
           <ol>
             <li>Turn on <strong>Settings, Capabilities, Create and edit files</strong>.</li>
-            <li>For all seven: open <strong>Plugins</strong>, then <strong>Add, Add marketplace</strong>, and enter <code>gloriamu0001/briefcase-skills</code>.</li>
-            <li>For one skill: <a href="https://github.com/gloriamu0001/briefcase-skills#claude-app-claudeai-claude-desktop-cowork-no-terminal">download its zip</a>, then open <strong>Plugins</strong>, then <strong>Add, Upload plugin</strong>, and drop it in.</li>
+            <li>For all seven: open <strong>Plugins</strong>, then <strong>Add, Add marketplace</strong>, and enter <code>gloriamu0001/consultant-kit</code>.</li>
+            <li>For one skill: <a href="https://github.com/gloriamu0001/consultant-kit#claude-app-claudeai-claude-desktop-cowork-no-terminal">download its zip</a>, then open <strong>Plugins</strong>, then <strong>Add, Upload plugin</strong>, and drop it in.</li>
           </ol>
-          <p class="note"><a href="https://github.com/gloriamu0001/briefcase-skills/blob/main/docs/getting-started.md">Step-by-step guide</a></p>
+          <p class="note"><a href="https://github.com/gloriamu0001/consultant-kit/blob/main/docs/getting-started.md">Step-by-step guide</a></p>
         </div>
         <div class="path">
           <h3>Claude Code</h3>
           <p class="who">Type these in a Claude Code session.</p>
-<pre>/plugin marketplace add gloriamu0001/briefcase-skills
-/plugin install briefcase@briefcase-skills</pre>
+<pre>/plugin marketplace add gloriamu0001/consultant-kit
+/plugin install consultant-kit@consultant-kit</pre>
           <p class="note">For one skill only, use the command in the next column.</p>
         </div>
         <div class="path">
           <h3>Codex, Cursor, Copilot and more</h3>
           <p class="who">Any assistant that reads Agent Skills. Needs Node.js.</p>
-<pre>npx skills add gloriamu0001/briefcase-skills</pre>
-          <p class="note">Add <code>--skill briefcase-frame</code> for one skill, or <code>-g</code> to install for all your projects.</p>
+<pre>npx skills add gloriamu0001/consultant-kit</pre>
+          <p class="note">Add <code>--skill consultant-kit-frame</code> for one skill, or <code>-g</code> to install for all your projects.</p>
         </div>
       </div>
     </div>
@@ -232,7 +232,7 @@
   <section>
     <div class="wrap two">
       <div>
-        <h2>What's in the case</h2>
+        <h2>What's in the kit</h2>
         <ul class="plain">
           <li><strong>No personas.</strong> No "you are a world-class consultant".</li>
           <li><strong>Guesses named, not stated as fact.</strong> The reply ends with what it assumed.</li>
@@ -243,9 +243,9 @@
       </div>
       <div>
         <h2>More helpful than Claude on its own</h2>
-        <p>In a blind test on 28 cases, an AI judge chose Briefcase replies as the most helpful more often than replies from Claude Opus 5.5 and Claude Sonnet 5.5 on their own.</p>
+        <p>In a blind test on 28 cases, an AI judge chose Consultant Kit replies as the most helpful more often than replies from Claude Opus 5.5 and Claude Sonnet 5.5 on their own.</p>
         <p>Helpful means the reply addresses your real problem, gives steps you can act on, contains nothing wrong or made up, and suits you in length and format.</p>
-        <p>Each case also had a planted trap. Briefcase replies avoided it in 109 of 112 replies; Claude on its own did in 44 of 112. Briefcase is built for Claude and should work in other assistants.</p>
+        <p>Each case also had a planted trap. Consultant Kit replies avoided it in 109 of 112 replies; Claude on its own did in 44 of 112. Consultant Kit is built for Claude and should work in other assistants.</p>
       </div>
     </div>
   </section>
@@ -253,8 +253,8 @@
 
 <footer>
   <div class="wrap">
-    <p>Briefcase is free to use, share and adapt under <a href="https://github.com/gloriamu0001/briefcase-skills/blob/main/LICENSE">CC BY-SA 4.0</a>. Credit it and share your changes alike.</p>
-    <p><a href="https://github.com/gloriamu0001/briefcase-skills">Source on GitHub</a>. <a href="https://github.com/gloriamu0001/briefcase-skills/issues/new/choose">Report a problem or idea</a>. <a href="https://github.com/gloriamu0001/briefcase-skills/blob/main/docs/privacy.md">Privacy</a>.</p>
+    <p>Consultant Kit is free to use, share and adapt under <a href="https://github.com/gloriamu0001/consultant-kit/blob/main/LICENSE">CC BY-SA 4.0</a>. Credit it and share your changes alike.</p>
+    <p><a href="https://github.com/gloriamu0001/consultant-kit">Source on GitHub</a>. <a href="https://github.com/gloriamu0001/consultant-kit/issues/new/choose">Report a problem or idea</a>. <a href="https://github.com/gloriamu0001/consultant-kit/blob/main/docs/privacy.md">Privacy</a>.</p>
   </div>
 </footer>
 
