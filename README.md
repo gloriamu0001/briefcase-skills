@@ -84,6 +84,8 @@ npx skills add gloriamu0001/briefcase-skills --skill briefcase-frame  # one skil
 npx skills add gloriamu0001/briefcase-skills --skill '*'              # all seven
 ```
 
+This installs into the current project. Add `-g` to install for all your projects.
+
 ### Any chat app, no install
 
 Open a skill's `SKILL.md`, copy its text and its `eval.md` into a fresh chat, then describe your problem.

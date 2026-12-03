@@ -30,7 +30,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           tag="${GITHUB_REF_NAME}"
-          if gh release view "$tag" >/dev/null 2>&1; then
+          if gh release view "$tag" --json isDraft -q .isDraft 2>/dev/null | grep -q false; then
+            echo "Release $tag is already published; leaving its zips as they are."
+          elif gh release view "$tag" >/dev/null 2>&1; then
             gh release upload "$tag" dist/*.zip --clobber
           else
             gh release create "$tag" dist/*.zip --draft --title "Briefcase $tag" --notes "See CHANGELOG.md."

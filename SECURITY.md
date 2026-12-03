@@ -8,7 +8,7 @@ Briefcase is text only. Each skill is a Markdown file of instructions and a Mark
 - no `allowed-tools` or other tool permissions,
 - no network calls, MCP servers or hooks.
 
-You can read every line of a skill before you install it. Every push is scanned with [Cisco AI Defense skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) for prompt injection and data exfiltration patterns.
+You can read every line of a skill before you install it. Every push to `main` and every pull request is scanned with [Cisco AI Defense skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) for prompt injection and data exfiltration patterns.
 
 ## Install only from the source
 

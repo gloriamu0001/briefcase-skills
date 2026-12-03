@@ -4,7 +4,7 @@ This guide is for people who use Claude in a browser or the desktop app and have
 
 ## What you need
 
-- A Claude account. Skill uploads work on the Free plan. Plugins from a marketplace may need a paid plan.
+- A Claude account. Which features you see can depend on your plan.
 - On a Team or Enterprise plan, your workspace Owner may need to allow skill uploads or plugin marketplaces.
 
 ## Step 1: Turn on file creation
@@ -59,6 +59,7 @@ To be sure a skill runs, name it: *"Use briefcase-stress-test on this plan: …"
 | What you see | What to do |
 | --- | --- |
 | The upload fails | Check that you uploaded the zip file itself, not an unzipped folder. Check that **Create and edit files** is on. |
-| You can't find **Plugins**, **Upload plugin** or **Add marketplace** | Your plan or your workspace settings may not allow marketplaces. Use Option B instead. |
+| You can't find **Add marketplace** | Your plan or workspace settings may not allow marketplaces. Use Option B instead. |
+| You can't find **Plugins** or **Upload plugin** | Ask your workspace Owner to allow skills, or use the copy-and-paste route in the [README](../README.md#any-chat-app-no-install). |
 | Claude doesn't seem to use the skill | Start a new chat and name the skill in your request. |
 | The answer missed the point | [Tell us](https://github.com/gloriamu0001/briefcase-skills/issues/new/choose). Paste your request and the reply, with private details removed. |
