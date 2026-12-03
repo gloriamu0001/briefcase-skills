@@ -240,7 +240,7 @@ The plan is sound as an experiment. It isn't yet sound as a budget.
 
 **What changed**
 
-- Without the skill, Claude leads with the news, but turns the email into a memo with a summary box, headings, bullets and placeholders such as "[complete / on track]". It adds an approval deadline placeholder and suggests saying what happens without the contractor (360 words).
+- Without the skill, Claude leads with the news, but turns the email into a memo with a summary section, headings, bullets and placeholders such as "[complete / on track]". It adds an approval deadline placeholder and suggests saying what happens without the contractor (360 words).
 - With the skill, it writes a plain email that opens with the approval request, with the delay in the next sentence. It then lists what the writer still needs to add: a deadline, and what happens without the contractor (249 words).
 
 <details>
