@@ -1,6 +1,14 @@
 # Before and after
 
-Each request below ran twice in a fresh Claude session (Claude Opus 5.5, no tools): once on its own, and once with the skill's text loaded. Each ran once. Both replies are shown in full.
+Each request below ran twice in a fresh Claude session: once on its own, and once with the skill's `SKILL.md` and its self-check `eval.md` pasted in before the request. Both replies are shown in full and unedited.
+
+How they were run, so you can judge them:
+
+- Claude Opus 5.5 at high effort, no tools, and a one-line system prompt ("Reply to the user."), the same for both versions.
+- One run per version. Another run could read differently.
+- The skill text was pasted in, so these runs do not test whether an installed skill starts on its own.
+- The Briefcase author wrote the three requests to fit each skill.
+- Headings inside a reply are the reply's own.
 
 Plain Claude is already good at these tasks. In all three cases it avoided the most obvious mistake. The skills change the focus and the discipline of the reply: one question instead of a toolkit, guesses marked instead of stated as fact, and the ask in the first sentence.
 
@@ -14,8 +22,8 @@ Plain Claude is already good at these tasks. In all three cases it avoided the m
 
 **What changed**
 
-- Without the skill, Claude diagnoses first, then offers a table of five causes and fixes, a December timing push and a four-part plan for the manager (720 words).
-- With the skill, it names the one question the plan must answer, ties it to the manager's decision, and splits it into six stages, each with the data that would answer it. It marks its guesses (489 words).
+- Without the skill, Claude diagnoses first and questions whether headcount is the right measure. It then offers a table of five causes and fixes, a December timing push and a four-part plan for the manager (720 words).
+- With the skill, it names the one question the plan must answer, ties it to the manager's decision, and splits it into five stages plus an "other" check, each with the data that would answer it. It marks its guesses (489 words).
 
 <details>
 <summary><strong>Without a skill</strong></summary>
@@ -82,7 +90,7 @@ If you can share what the logs look like or how the tool is currently accessed, 
 </details>
 
 <details>
-<summary><strong>With `briefcase-frame`</strong></summary>
+<summary><strong>With <code>briefcase-frame</code></strong></summary>
 
 **Question:** Why have only about 40 of 600 employees used the HR assistant, and most of them only once, so that your manager can pick what the adoption plan targets by the end of the month, using the current tool and team [assumption]?
 
@@ -117,7 +125,7 @@ Correct anything marked [assumption] and I will reframe.
 
 **What changed**
 
-- Without the skill, Claude says "not yet" and gives typical conversion rates and salary costs as facts, plus marketing tips (453 words).
+- Without the skill, Claude says "not yet" and suggests the same two fixes: a pre-order test at $29, and hiring only once revenue holds. It uses typical figures, such as 2–5% conversion and about $20 for rival tools, without marking them as estimates, and adds launch tips (453 words).
 - With the skill, it gives the verdict "Revise", quotes each line of the plan that rests on a guess, and gives an early warning sign and a stop rule for each way the plan could fail. It marks its guessed numbers, says what to keep, and states the limits of its review (607 words).
 
 <details>
@@ -164,7 +172,7 @@ I can help build the scenario model or draft the email sequence if that's useful
 </details>
 
 <details>
-<summary><strong>With `briefcase-stress-test`</strong></summary>
+<summary><strong>With <code>briefcase-stress-test</code></strong></summary>
 
 **Revise.** The launch itself is cheap to try, but the hires depend on a 10% conversion rate that nothing you gave me supports.
 
@@ -232,8 +240,8 @@ The plan is sound as an experiment. It isn't yet sound as a budget.
 
 **What changed**
 
-- Without the skill, Claude leads with the news, but turns the email into a memo with headings, bullets and placeholders such as "[complete / on track]" (360 words).
-- With the skill, it writes a plain email whose first sentence asks for approval and states the delay, then lists what the writer still needs to add: a deadline, and what happens without the contractor (249 words).
+- Without the skill, Claude leads with the news, but turns the email into a memo with a summary box, headings, bullets and placeholders such as "[complete / on track]". It adds an approval deadline placeholder and suggests saying what happens without the contractor (360 words).
+- With the skill, it writes a plain email that opens with the approval request, with the delay in the next sentence. It then lists what the writer still needs to add: a deadline, and what happens without the contractor (249 words).
 
 <details>
 <summary><strong>Without a skill</strong></summary>
@@ -283,7 +291,7 @@ Thanks,
 </details>
 
 <details>
-<summary><strong>With `briefcase-communicate`</strong></summary>
+<summary><strong>With <code>briefcase-communicate</code></strong></summary>
 
 **Subject:** Customer portal: approval needed for a contractor, launch likely moving to mid-April
 

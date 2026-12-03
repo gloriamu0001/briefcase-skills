@@ -30,11 +30,11 @@ Same request, same model (Claude Opus 5.5), fresh session: once on its own, once
 
 | The request | Claude on its own | Claude with Briefcase |
 | --- | --- | --- |
-| **"My manager wants a plan to fix adoption of our HR assistant. Where do I start?"** | Diagnoses first, then a table of five causes and fixes, a December timing push and a four-part plan (720 words) | `briefcase-frame`: the one question the plan must answer, tied to the manager's decision, split into six stages, each with the data that answers it (489 words) |
-| **"Is our plan to launch a $29 paid tier and fund two hires from it ready?"** | "Not yet", with typical conversion rates and salary costs stated as facts, plus marketing tips | `briefcase-stress-test`: verdict "Revise", each weak line of the plan quoted, an early warning sign and a stop rule for each way it could fail, guessed numbers marked |
-| **"Clean up this update to leadership"** (a delay and an $18k request buried at the end) | Leads with the news, but as a memo with headings, bullets and "[complete / on track]" placeholders | `briefcase-communicate`: a plain email whose first sentence asks for approval and states the delay, plus what the writer still needs to add |
+| **"My manager wants a plan to fix adoption of our HR assistant. Where do I start?"** | Diagnoses first and questions the headcount measure, then gives a table of five causes and fixes, a December timing push and a four-part plan (720 words) | `briefcase-frame`: the one question the plan must answer, tied to the manager's decision, split into five stages plus an "other" check, each with the data that answers it (489 words) |
+| **"Is our plan to launch a $29 paid tier and fund two hires from it ready?"** | "Not yet". Suggests a pre-order test and hiring only once revenue holds. Uses typical figures, such as 2–5% conversion, without marking them as estimates (453 words) | `briefcase-stress-test`: verdict "Revise". Quotes each line of the plan that rests on a guess, gives an early warning sign and a stop rule for each way it could fail, and marks its guessed numbers (607 words) |
+| **"Clean up this update to leadership"** (a delay and an $18k request buried at the end) | Leads with the news, as a memo with a summary box, headings, bullets and "[complete / on track]" placeholders (360 words) | `briefcase-communicate`: a plain email that opens with the approval request, with the delay in the next sentence (249 words) |
 
-Plain Claude is already good, and it avoided the obvious mistake in all three cases. Briefcase changes the focus and discipline of the reply. Full replies, one run each: [docs/examples.md](docs/examples.md).
+Plain Claude is already good: it avoided the obvious mistake in all three cases, and on the paid-tier plan it reached the same two fixes. Briefcase changes the focus and discipline of the reply. Full replies and how they were run: [docs/examples.md](docs/examples.md).
 
 ## The seven skills
 
