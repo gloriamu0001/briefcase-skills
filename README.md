@@ -4,7 +4,7 @@
 
 **Seven problem-solving moves from consulting practice, packaged as skills for your AI assistant.**
 
-Frame the real question. Decide what to skip. Test your hunch. Find what your notes add up to. Break your plan before reality does. Write the memo. Send the message people actually read.
+Use them to frame the real question, decide what to skip, test a hunch, find what your notes add up to, stress-test a plan, write a decision memo, and write a message people read.
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/gloriamu0001/briefcase-skills)](https://github.com/gloriamu0001/briefcase-skills/releases/latest)
@@ -12,7 +12,7 @@ Frame the real question. Decide what to skip. Test your hunch. Find what your no
 ![Built for Claude](https://img.shields.io/badge/built%20for-Claude-D97757)
 [![Security scan](https://github.com/gloriamu0001/briefcase-skills/actions/workflows/scan.yml/badge.svg)](https://github.com/gloriamu0001/briefcase-skills/actions/workflows/scan.yml)
 
-[Install](#install) · [The seven skills](#the-seven-skills) · [See the difference](#see-the-difference) · [Never used a terminal? Start here](docs/getting-started.md)
+[The seven skills](#the-seven-skills) · [See the difference](#see-the-difference) · [Install](#install) · [Never used a terminal? Start here](docs/getting-started.md)
 
 </div>
 
@@ -20,32 +20,9 @@ Frame the real question. Decide what to skip. Test your hunch. Find what your no
 
 ## Why Briefcase
 
-AI can now do almost any task to an averagely good level. Doing it excellently still takes expertise. Briefcase packages seven moves from consulting practice, so your assistant frames the question before it answers, marks its guesses, and puts the ask first.
+AI can now do almost any task to an averagely good level. Doing it excellently still takes expertise. Briefcase packages seven moves from consulting practice, so your assistant frames the question before it answers, names its guesses, and puts the ask first.
 
-Each skill does one move, works on its own, and starts when your request fits it. You don't need to learn any method first. Describe your problem in your own words.
-
-## See the difference
-
-Same request, same model (Claude Opus 5.5), fresh session: once on its own, once with the skill.
-
-| The request | Claude on its own | Claude with Briefcase |
-| --- | --- | --- |
-| **"My manager wants a plan to fix adoption of our HR assistant. Where do I start?"** | Diagnoses first and questions the headcount measure, then gives a table of five causes and fixes, a December timing push and a four-part plan (720 words) | `briefcase-frame`: the one question to put to the manager, a check on the measure, five points where people drop off with how to check each, dated next steps and a note to send the manager (732 words) |
-| **"Is our plan to launch a $29 paid tier and fund two hires from it ready?"** | "Not yet". Suggests a pre-order test and hiring only once revenue holds. Uses typical figures, such as 2–5% conversion, without marking them as estimates (453 words) | `briefcase-stress-test`: keep the launch, cut the link between forecast and hires. Quotes each weak line, works out the 3% case, gives early warning signs, a hiring rule tied to break-even, an ordered plan, and the figures it assumed (752 words) |
-| **"Clean up this update to leadership"** (a delay and an $18k request buried at the end) | Leads with the news, as a memo with a summary section, headings, bullets and "[complete / on track]" placeholders (360 words) | `briefcase-communicate`: a plain email with the delay and the $18k in the first sentence and a yes-or-no question at the end, plus the two missing facts with ready wording (371 words) |
-
-Full replies and how they were run: [docs/examples.md](docs/examples.md).
-
-**More helpful than Claude on its own.** In a blind test on 28 cases, an AI judge compared Briefcase replies with replies from Claude Opus 5.5 and Claude Sonnet 5.5 on their own. On both models, the judge chose a Briefcase reply as the most helpful more often: in 17 of 28 cases on Opus (11 for Opus on its own) and 15 of 28 on Sonnet (13 for Sonnet on its own).
-
-A reply counts as more helpful when it:
-
-- addresses the user's real problem,
-- gives steps the user can act on,
-- contains nothing wrong or made up,
-- has a length and format that suit the user.
-
-**Fewer traps.** Each test case had a planted trap, such as a solution posing as the problem or a guess posing as a fact. Briefcase replies avoided it in 109 of 112 replies; Claude on its own did in 44 of 112.
+Each skill does one move and works on its own. It starts when your request fits it, so you don't need to learn a method first. Describe your problem in your own words.
 
 ## The seven skills
 
@@ -59,14 +36,46 @@ A reply counts as more helpful when it:
 | Needing someone to make a call | [`briefcase-decide`](skills/briefcase-decide/SKILL.md) | A one-page decision memo with fair options, one recommendation, and what would reverse it |
 | Writing an email or update that has to land | [`briefcase-communicate`](skills/briefcase-communicate/SKILL.md) | A message where the reader knows from the first lines what you ask and any bad news |
 
+## See the difference
+
+We gave Claude Opus 5.5 the same request twice, each time in a fresh session: once on its own and once with the skill.
+
+| The request | Claude on its own | Claude with Briefcase |
+| --- | --- | --- |
+| **"My manager wants a plan to fix adoption of our HR assistant. Where do I start?"** | Diagnoses first and questions the headcount measure. Then a table of five causes and fixes, a December timing push and a four-part plan. 720 words. | **`briefcase-frame`**: the one question to put to the manager and a check on the measure. Five points where people drop off, each with how to check it. Dated next steps and a note to send the manager. 732 words. |
+| **"Is our plan to launch a $29 paid tier and fund two hires from it ready?"** | "Not yet". Suggests a pre-order test and hiring only once revenue holds. Uses typical figures, such as 2–5% conversion, without marking them as estimates. 453 words. | **`briefcase-stress-test`**: keep the launch, but cut the link between forecast and hires. Quotes each weak line and works out the 3% case. Early warning signs, a hiring rule tied to break-even, an ordered plan, and the figures it assumed. 752 words. |
+| **"Clean up this update to leadership"** (a delay and an $18k request buried at the end) | Leads with the news, but as a memo with a summary section, headings, bullets and "[complete / on track]" placeholders. 360 words. | **`briefcase-communicate`**: a plain email with the delay and the $18k in the first sentence and a yes-or-no question at the end. Then the two missing facts, with ready wording. 371 words. |
+
+Full replies and how they were run: [docs/examples.md](docs/examples.md).
+
+### More helpful than Claude on its own
+
+In a blind test on 28 cases, an AI judge compared Briefcase replies with replies from Claude Opus 5.5 and Claude Sonnet 5.5 on their own. On both models, the judge picked a Briefcase reply as the most helpful more often:
+
+| Model | Briefcase reply most helpful | Model on its own most helpful |
+| --- | --- | --- |
+| Claude Opus 5.5 | 17 of 28 cases | 11 of 28 cases |
+| Claude Sonnet 5.5 | 15 of 28 cases | 13 of 28 cases |
+
+A reply counts as more helpful when it:
+
+- addresses the user's real problem,
+- gives steps the user can act on,
+- contains nothing wrong or made up,
+- has a length and format that suit the user.
+
+### Fewer traps
+
+Each test case had a planted trap, such as a solution posing as the problem or a guess posing as a fact. Briefcase replies avoided the trap in 109 of 112 replies. Claude on its own avoided it in 44 of 112.
+
 ## Install
 
-Pick the line that matches the app you use. Each route installs either one skill or all seven.
+Pick the section for the app you use. Each route can install one skill or all seven.
 
 ### Claude app (claude.ai, Claude Desktop, Cowork): no terminal
 
 1. Turn on **Settings → Capabilities → Create and edit files**. Skills need it.
-2. Install the skills, choosing one of these:
+2. Install the skills in one of two ways:
    - **All seven:** open **Plugins** in the sidebar, click **Add → Add marketplace**, enter `gloriamu0001/briefcase-skills`, then install **briefcase**.
    - **One skill:** download its zip below, then open **Plugins**, click **Add → Upload plugin**, and drop in the zip.
 
@@ -120,9 +129,9 @@ Describe your situation the way you would to a colleague. The assistant picks th
 
 ## How it's built
 
-Every skill follows the same shape: the method first, then the tools for each judgment, the shape of a useful reply, and a short self-check (`eval.md`) the assistant runs before it answers.
+Every skill has the same four parts: the method, the tools for each judgment, the shape of a useful reply, and a short self-check (`eval.md`) that the assistant runs before it answers.
 
-- **No personas.** No "you are a world-class consultant".
+- **No personas.** No skill tells the assistant "you are a world-class consultant".
 - **Guesses named, not stated as fact.** The reply ends with one line on what it assumed.
 - **Proportionate.** A small question gets a short answer.
 - **Text only.** No scripts, no tool permissions, no network access. You can read every line before you install.
@@ -142,7 +151,7 @@ Briefcase is licensed under [CC BY-SA 4.0](LICENSE). You may use, share and adap
 
 Each `SKILL.md` carries its license and source in its header, so the credit travels with every copy. Please keep those lines.
 
-## Credits
+## Sources
 
 The skills are written fresh. Ideas came from these sources, which are worth reading:
 
