@@ -50,8 +50,8 @@ Pick the line that matches the app you use. Each route installs either one skill
 
 1. Turn on **Settings → Capabilities → Create and edit files**. Skills need it.
 2. Install the skills, choosing one of these:
-   - **All seven:** go to **Customize → Plugins → Add → Add marketplace**, enter `gloriamu0001/briefcase-skills`, then install **briefcase**.
-   - **One skill:** download its zip below, then go to **Customize → Skills → + → Create skill → Upload a skill** and choose the file.
+   - **All seven:** open **Plugins** in the sidebar, click **Add → Add marketplace**, enter `gloriamu0001/briefcase-skills`, then install **briefcase**.
+   - **One skill:** download its zip below, then open **Plugins**, click **Add → Upload plugin**, and drop in the zip.
 
 | Skill | Download |
 | --- | --- |
