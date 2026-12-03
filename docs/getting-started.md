@@ -21,8 +21,8 @@ Skills need Claude's code execution feature.
 
 1. Open **Plugins** in the left sidebar. In some versions this is called **Customize**.
 2. Click **Add**, then **Add marketplace**.
-3. Enter `gloriamu0001/briefcase-skills` and confirm.
-4. Find **briefcase** in the list and install it.
+3. Enter `gloriamu0001/consultant-kit` and confirm.
+4. Find **consultant-kit** in the list and install it.
 
 To get updates automatically, turn on **Sync automatically** for the marketplace if your app shows that option.
 
@@ -40,7 +40,7 @@ Repeat for each skill you want. You can drop several zips at once.
 
 Start a new chat and describe your problem in your own words. You don't need to name the skill. Claude uses it when your request fits.
 
-To be sure a skill runs, name it: *"Use briefcase-stress-test on this plan: …"*
+To be sure a skill runs, name it: *"Use consultant-kit-stress-test on this plan: …"*
 
 ### Which skill do I need?
 
@@ -62,4 +62,4 @@ To be sure a skill runs, name it: *"Use briefcase-stress-test on this plan: …"
 | You can't find **Add marketplace** | Your plan or workspace settings may not allow marketplaces. Use Option B instead. |
 | You can't find **Plugins** or **Upload plugin** | Ask your workspace Owner to allow skills, or use the copy-and-paste route in the [README](../README.md#any-chat-app-no-install). |
 | Claude doesn't seem to use the skill | Start a new chat and name the skill in your request. |
-| The answer missed the point | [Tell us](https://github.com/gloriamu0001/briefcase-skills/issues/new/choose). Paste your request and the reply, with private details removed. |
+| The answer missed the point | [Tell us](https://github.com/gloriamu0001/consultant-kit/issues/new/choose). Paste your request and the reply, with private details removed. |

@@ -1,9 +1,9 @@
 ---
-name: briefcase-frame
+name: consultant-kit-frame
 description: "Turns a vague problem, a symptom, a complaint or a ready-made solution into one question whose answer would settle the decision, sets its scope, and splits it into parts that each say what would answer them. Use when the user asks to frame, define, scope, structure or break down a problem, asks what the real question is or where to start, brings a solution without saying what it is for, or is about to start research or analysis on a problem that is still fuzzy. Not for ranking a list of tasks or questions already in hand, not for testing an answer the user already holds, and not when the question is already specific."
 license: CC-BY-SA-4.0
 metadata:
-  source: "https://github.com/gloriamu0001/briefcase-skills"
+  source: "https://github.com/gloriamu0001/consultant-kit"
 ---
 
 # Frame

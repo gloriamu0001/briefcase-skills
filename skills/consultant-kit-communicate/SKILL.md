@@ -1,9 +1,9 @@
 ---
-name: briefcase-communicate
+name: consultant-kit-communicate
 description: "Writes or restructures a message so the reader knows from the first lines what is asked of them and any bad news, with the reasons and the user's own evidence underneath, in the user's voice and ready to send. Use when the user has a conclusion, a request or news to get across in an email, update, memo or post, asks to make a draft clearer, more direct or quicker to the point, or has to tell a boss, client or committee something unwelcome. Not for working out what a set of findings adds up to, and not for a proofread or a change of tone alone."
 license: CC-BY-SA-4.0
 metadata:
-  source: "https://github.com/gloriamu0001/briefcase-skills"
+  source: "https://github.com/gloriamu0001/consultant-kit"
 ---
 
 # Communicate

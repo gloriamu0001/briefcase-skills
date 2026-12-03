@@ -1,0 +1,4 @@
+interface:
+  display_name: "/consultant-kit-stress-test"
+  short_description: "Attack a plan and name the holes that decide it."
+  default_prompt: "Use /consultant-kit-stress-test on this plan: should I proceed, revise or stop, and what are the holes?"

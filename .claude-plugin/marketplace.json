@@ -1,17 +1,17 @@
 {
-  "name": "briefcase-skills",
+  "name": "consultant-kit",
   "owner": {
     "name": "gloriamu0001",
     "url": "https://github.com/gloriamu0001"
   },
   "metadata": {
-    "description": "Briefcase: seven problem-solving skills from consulting practice, for working through a problem with an AI assistant."
+    "description": "Consultant's Problem-Solving Kit: seven problem-solving skills from consulting practice, for working through a problem with an AI assistant."
   },
   "plugins": [
     {
-      "name": "briefcase",
+      "name": "consultant-kit",
       "source": "./",
-      "description": "All seven Briefcase skills: frame a problem, prioritize, test a hypothesis, synthesize notes, stress-test a plan, write a decision memo, and write a clear message.",
+      "description": "All seven Consultant Kit skills: frame a problem, prioritize, test a hypothesis, synthesize notes, stress-test a plan, write a decision memo, and write a clear message.",
       "category": "productivity"
     }
   ]

@@ -1,5 +1,5 @@
 name: Works in another assistant
-description: Tell us whether Briefcase works in Codex, Cursor, Copilot, Gemini or another assistant.
+description: Tell us whether Consultant Kit works in Codex, Cursor, Copilot, Gemini or another assistant.
 labels: ["compatibility"]
 body:
   - type: input

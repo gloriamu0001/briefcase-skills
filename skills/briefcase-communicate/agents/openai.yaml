@@ -1,4 +1,0 @@
-interface:
-  display_name: "/briefcase-communicate"
-  short_description: "Write a message that leads with the ask and any bad news."
-  default_prompt: "Use /briefcase-communicate to turn these notes into a message for this reader, with the ask and any bad news first."

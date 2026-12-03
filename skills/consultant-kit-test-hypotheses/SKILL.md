@@ -1,9 +1,9 @@
 ---
-name: briefcase-test-hypotheses
+name: consultant-kit-test-hypotheses
 description: "Turns a tentative answer into the two or three conditions that must be true for it to stand and the cheapest tests that could prove it wrong, each with a kill result fixed before the test runs. When results come back, says whether the answer still stands. Use when the user has a hunch, a leading option or a best guess and wants to know if it is right before committing time or money, asks how they would know they are wrong, how to test or validate an idea, or what to check first, is about to start research to confirm something, or brings back test results. Not for attacking a finished plan or document, and not for a choice that is small and easy to undo."
 license: CC-BY-SA-4.0
 metadata:
-  source: "https://github.com/gloriamu0001/briefcase-skills"
+  source: "https://github.com/gloriamu0001/consultant-kit"
 ---
 
 # Test hypotheses

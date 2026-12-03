@@ -35,7 +35,7 @@ jobs:
           elif gh release view "$tag" >/dev/null 2>&1; then
             gh release upload "$tag" dist/*.zip --clobber
           else
-            gh release create "$tag" dist/*.zip --draft --title "Briefcase $tag" --notes "See CHANGELOG.md."
+            gh release create "$tag" dist/*.zip --draft --title "Consultant Kit $tag" --notes "See CHANGELOG.md."
           fi
       - uses: actions/upload-artifact@v4
         with:

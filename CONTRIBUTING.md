@@ -1,10 +1,10 @@
-# Contributing to Briefcase
+# Contributing to Consultant Kit
 
 Thank you for helping. The most useful contributions are reports of real use.
 
 ## Report a bad answer
 
-A skill gave a reply that missed the point, ran too long, invented a fact or skipped a step? [Open a "Skill gave a bad answer" issue](https://github.com/gloriamu0001/briefcase-skills/issues/new?template=bad-answer.yml). Include:
+A skill gave a reply that missed the point, ran too long, invented a fact or skipped a step? [Open a "Skill gave a bad answer" issue](https://github.com/gloriamu0001/consultant-kit/issues/new?template=bad-answer.yml). Include:
 
 - the skill and the assistant you used (for example Claude Opus in claude.ai, or Codex),
 - your request, with private details removed,
@@ -13,7 +13,7 @@ A skill gave a reply that missed the point, ran too long, invented a fact or ski
 
 ## Tell us it works (or not) in another assistant
 
-Briefcase is built for Claude. Reports from Codex, Cursor, Copilot, Gemini and others help everyone. Use the "Works in another assistant" issue form.
+Consultant Kit is built for Claude. Reports from Codex, Cursor, Copilot, Gemini and others help everyone. Use the "Works in another assistant" issue form.
 
 ## Suggest a change to a skill
 
@@ -34,7 +34,7 @@ Open a "New skill idea" issue. Describe the move, when someone would need it, an
 
 ## License of contributions
 
-By contributing, you agree that your contribution is licensed under [CC BY-SA 4.0](LICENSE), like the rest of Briefcase.
+By contributing, you agree that your contribution is licensed under [CC BY-SA 4.0](LICENSE), like the rest of Consultant Kit.
 
 ## Conduct
 

@@ -1,9 +1,9 @@
 ---
-name: briefcase-synthesize
+name: consultant-kit-synthesize
 description: "Reads a pile of material (notes, transcripts, survey comments, results, research) and says which way it points for a decision, in at most three claims, each with its evidence from the material and what it means for the choice. Use when the user has material and asks what it means, what it adds up to, what to conclude from it, or what the themes or takeaways are for a choice they face. Not for a faithful summary, minutes or a record of what was said, and not for a choice the user brings no material for."
 license: CC-BY-SA-4.0
 metadata:
-  source: "https://github.com/gloriamu0001/briefcase-skills"
+  source: "https://github.com/gloriamu0001/consultant-kit"
 ---
 
 # Synthesize

@@ -82,7 +82,7 @@ If you can share what the logs look like or how the tool is currently accessed, 
 </details>
 
 <details>
-<summary><strong>With <code>briefcase-frame</code></strong></summary>
+<summary><strong>With <code>consultant-kit-frame</code></strong></summary>
 
 Start by finding out why people don't use it before planning how to get them to. With 40 of 600 people trying it and most never coming back, a launch push could just send more people to something that fails them. The question I'd put to your manager is this: **why do employees with HR policy questions go elsewhere, so that they can choose by the end of December what to change, or whether to keep pushing it, using the team you have and no rebuild?** (The team and the no-rebuild limit are my guesses.) I've left the technology itself out unless the evidence points there.
 
@@ -176,7 +176,7 @@ I can help build the scenario model or draft the email sequence if that's useful
 </details>
 
 <details>
-<summary><strong>With <code>briefcase-stress-test</code></strong></summary>
+<summary><strong>With <code>consultant-kit-stress-test</code></strong></summary>
 
 Fix one thing before you launch: don't commit to the two support hires on this forecast. The 10% conversion rests on a survey answer that wasn't about your price or your features, and hiring is the part of this plan that's hard to undo.
 
@@ -289,7 +289,7 @@ Thanks,
 </details>
 
 <details>
-<summary><strong>With <code>briefcase-communicate</code></strong></summary>
+<summary><strong>With <code>consultant-kit-communicate</code></strong></summary>
 
 **Subject:** Customer portal: launch likely moving to mid-April, approval needed for an $18k contractor
 

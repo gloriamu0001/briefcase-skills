@@ -1,4 +1,0 @@
-interface:
-  display_name: "/briefcase-synthesize"
-  short_description: "Say which way a pile of material points for a decision."
-  default_prompt: "Use /briefcase-synthesize on this material: which way does it point for my decision, and what would make that wrong?"

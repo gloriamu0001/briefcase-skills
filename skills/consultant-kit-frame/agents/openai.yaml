@@ -1,0 +1,4 @@
+interface:
+  display_name: "/consultant-kit-frame"
+  short_description: "Turn a vague problem into one answerable question."
+  default_prompt: "Use /consultant-kit-frame on this problem: what is the one question to answer, what is in scope, and what are its parts?"

@@ -1,8 +1,8 @@
 # Security
 
-## What Briefcase contains
+## What Consultant Kit contains
 
-Briefcase is text only. Each skill is a Markdown file of instructions and a Markdown self-check, plus an optional metadata file for Codex. There are:
+Consultant Kit is text only. Each skill is a Markdown file of instructions and a Markdown self-check, plus an optional metadata file for Codex. There are:
 
 - no scripts or executable code in any skill,
 - no `allowed-tools` or other tool permissions,
@@ -12,8 +12,8 @@ You can read every line of a skill before you install it. Every push to `main` a
 
 ## Install only from the source
 
-Install Briefcase from `github.com/gloriamu0001/briefcase-skills` or a release on that page. A copy elsewhere may have been changed. Check that each `SKILL.md` header shows `source: "https://github.com/gloriamu0001/briefcase-skills"`.
+Install Consultant Kit from `github.com/gloriamu0001/consultant-kit` or a release on that page. A copy elsewhere may have been changed. Check that each `SKILL.md` header shows `source: "https://github.com/gloriamu0001/consultant-kit"`.
 
 ## Report a problem
 
-If you find text in a skill that could make an assistant act against its user, report it privately through [GitHub's private vulnerability reporting](https://github.com/gloriamu0001/briefcase-skills/security/advisories/new). Please do not open a public issue for it. You should get a reply within seven days.
+If you find text in a skill that could make an assistant act against its user, report it privately through [GitHub's private vulnerability reporting](https://github.com/gloriamu0001/consultant-kit/security/advisories/new). Please do not open a public issue for it. You should get a reply within seven days.

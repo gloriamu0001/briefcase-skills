@@ -1,9 +1,9 @@
 ---
-name: briefcase-prioritize
+name: consultant-kit-prioritize
 description: "Ranks a list of questions, tasks or counted causes by what each one would change, and says what to do first, what to leave out and when to stop. Use when the user has more to look into or do than time allows, asks what to focus on, what to cut, where to start or for the 80/20 of a list, or is about to start a large piece of research or AI-assisted work. Not for making the choice between a few options, and not when one next step is already obvious."
 license: CC-BY-SA-4.0
 metadata:
-  source: "https://github.com/gloriamu0001/briefcase-skills"
+  source: "https://github.com/gloriamu0001/consultant-kit"
 ---
 
 # Prioritize

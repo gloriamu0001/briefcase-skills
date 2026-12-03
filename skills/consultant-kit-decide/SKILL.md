@@ -1,9 +1,9 @@
 ---
-name: briefcase-decide
+name: consultant-kit-decide
 description: "Lays out a choice, as a one-page memo when someone else decides: the options described fairly, one recommendation, the result that would reverse it, and a yes-or-no ask with a date. Use when the user is choosing between a few known options, asks 'should I do X or Y' or 'help me decide', needs a yes or a sign-off from a boss, a board or a partner, or wants a record of a decision they are making, even if they never say 'memo'. Not for ranking a long list of tasks or questions, and not for wording a message about a decision that is already made."
 license: CC-BY-SA-4.0
 metadata:
-  source: "https://github.com/gloriamu0001/briefcase-skills"
+  source: "https://github.com/gloriamu0001/consultant-kit"
 ---
 
 # Decide

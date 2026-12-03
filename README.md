@@ -1,16 +1,16 @@
 <div align="center">
 
-# Briefcase
+# Consultant's Problem-Solving Kit
 
 **Seven problem-solving moves from consulting practice, packaged as skills for your AI assistant.**
 
 Use them to frame the real question, decide what to skip, test a hunch, find what your notes add up to, stress-test a plan, write a decision memo, and write a message people read.
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/gloriamu0001/briefcase-skills)](https://github.com/gloriamu0001/briefcase-skills/releases/latest)
+[![Release](https://img.shields.io/github/v/release/gloriamu0001/consultant-kit)](https://github.com/gloriamu0001/consultant-kit/releases/latest)
 ![Skills: 7](https://img.shields.io/badge/skills-7-blue)
 ![Built for Claude](https://img.shields.io/badge/built%20for-Claude-D97757)
-[![Security scan](https://github.com/gloriamu0001/briefcase-skills/actions/workflows/scan.yml/badge.svg)](https://github.com/gloriamu0001/briefcase-skills/actions/workflows/scan.yml)
+[![Security scan](https://github.com/gloriamu0001/consultant-kit/actions/workflows/scan.yml/badge.svg)](https://github.com/gloriamu0001/consultant-kit/actions/workflows/scan.yml)
 
 [The seven skills](#the-seven-skills) · [See the difference](#see-the-difference) · [Install](#install) · [Never used a terminal? Start here](docs/getting-started.md)
 
@@ -18,9 +18,9 @@ Use them to frame the real question, decide what to skip, test a hunch, find wha
 
 ---
 
-## Why Briefcase
+## Why Consultant Kit
 
-AI can now do almost any task to an averagely good level. Doing it excellently still takes expertise. Briefcase packages seven moves from consulting practice, so your assistant frames the question before it answers, names its guesses, and puts the ask first.
+AI can now do almost any task to an averagely good level. Doing it excellently still takes expertise. Consultant Kit packages seven moves from consulting practice, so your assistant frames the question before it answers, names its guesses, and puts the ask first.
 
 Each skill does one move and works on its own. It starts when your request fits it, so you don't need to learn a method first. Describe your problem in your own words.
 
@@ -28,31 +28,31 @@ Each skill does one move and works on its own. It starts when your request fits 
 
 | When you're… | Skill | What you get |
 | --- | --- | --- |
-| Staring at a vague problem, or handed a solution with no clear purpose | [`briefcase-frame`](skills/briefcase-frame/SKILL.md) | The one question whose answer would settle the decision, its scope, and its parts |
-| Facing more to do or look into than time allows | [`briefcase-prioritize`](skills/briefcase-prioritize/SKILL.md) | What to do first, what to leave out, and when to stop |
-| Holding a hunch you're about to bet time or money on | [`briefcase-test-hypotheses`](skills/briefcase-test-hypotheses/SKILL.md) | What must be true for it to hold, and the cheapest tests that could prove it wrong |
-| Sitting on a pile of notes, interviews or research | [`briefcase-synthesize`](skills/briefcase-synthesize/SKILL.md) | Which way the material points for your decision, in at most three claims with evidence |
-| About to sign, spend, announce or send something hard to undo | [`briefcase-stress-test`](skills/briefcase-stress-test/SKILL.md) | The guesses the plan leans on, how it would fail, and a verdict: proceed, revise or stop |
-| Needing someone to make a call | [`briefcase-decide`](skills/briefcase-decide/SKILL.md) | A one-page decision memo with fair options, one recommendation, and what would reverse it |
-| Writing an email or update that has to land | [`briefcase-communicate`](skills/briefcase-communicate/SKILL.md) | A message where the reader knows from the first lines what you ask and any bad news |
+| Staring at a vague problem, or handed a solution with no clear purpose | [`consultant-kit-frame`](skills/consultant-kit-frame/SKILL.md) | The one question whose answer would settle the decision, its scope, and its parts |
+| Facing more to do or look into than time allows | [`consultant-kit-prioritize`](skills/consultant-kit-prioritize/SKILL.md) | What to do first, what to leave out, and when to stop |
+| Holding a hunch you're about to bet time or money on | [`consultant-kit-test-hypotheses`](skills/consultant-kit-test-hypotheses/SKILL.md) | What must be true for it to hold, and the cheapest tests that could prove it wrong |
+| Sitting on a pile of notes, interviews or research | [`consultant-kit-synthesize`](skills/consultant-kit-synthesize/SKILL.md) | Which way the material points for your decision, in at most three claims with evidence |
+| About to sign, spend, announce or send something hard to undo | [`consultant-kit-stress-test`](skills/consultant-kit-stress-test/SKILL.md) | The guesses the plan leans on, how it would fail, and a verdict: proceed, revise or stop |
+| Needing someone to make a call | [`consultant-kit-decide`](skills/consultant-kit-decide/SKILL.md) | A one-page decision memo with fair options, one recommendation, and what would reverse it |
+| Writing an email or update that has to land | [`consultant-kit-communicate`](skills/consultant-kit-communicate/SKILL.md) | A message where the reader knows from the first lines what you ask and any bad news |
 
 ## See the difference
 
 We gave Claude Opus 5.5 the same request twice, each time in a fresh session: once on its own and once with the skill.
 
-| The request | Claude on its own | Claude with Briefcase |
+| The request | Claude on its own | Claude with Consultant Kit |
 | --- | --- | --- |
-| **"My manager wants a plan to fix adoption of our HR assistant. Where do I start?"** | Diagnoses first and questions the headcount measure. Then a table of five causes and fixes, a December timing push and a four-part plan. 720 words. | **`briefcase-frame`**: the one question to put to the manager and a check on the measure. Five points where people drop off, each with how to check it. Dated next steps and a note to send the manager. 732 words. |
-| **"Is our plan to launch a $29 paid tier and fund two hires from it ready?"** | "Not yet". Suggests a pre-order test and hiring only once revenue holds. Uses typical figures, such as 2–5% conversion, without marking them as estimates. 453 words. | **`briefcase-stress-test`**: keep the launch, but cut the link between forecast and hires. Quotes each weak line and works out the 3% case. Early warning signs, a hiring rule tied to break-even, an ordered plan, and the figures it assumed. 752 words. |
-| **"Clean up this update to leadership"** (a delay and an $18k request buried at the end) | Leads with the news, but as a memo with a summary section, headings, bullets and "[complete / on track]" placeholders. 360 words. | **`briefcase-communicate`**: a plain email with the delay and the $18k in the first sentence and a yes-or-no question at the end. Then the two missing facts, with ready wording. 371 words. |
+| **"My manager wants a plan to fix adoption of our HR assistant. Where do I start?"** | Diagnoses first and questions the headcount measure. Then a table of five causes and fixes, a December timing push and a four-part plan. 720 words. | **`consultant-kit-frame`**: the one question to put to the manager and a check on the measure. Five points where people drop off, each with how to check it. Dated next steps and a note to send the manager. 732 words. |
+| **"Is our plan to launch a $29 paid tier and fund two hires from it ready?"** | "Not yet". Suggests a pre-order test and hiring only once revenue holds. Uses typical figures, such as 2–5% conversion, without marking them as estimates. 453 words. | **`consultant-kit-stress-test`**: keep the launch, but cut the link between forecast and hires. Quotes each weak line and works out the 3% case. Early warning signs, a hiring rule tied to break-even, an ordered plan, and the figures it assumed. 752 words. |
+| **"Clean up this update to leadership"** (a delay and an $18k request buried at the end) | Leads with the news, but as a memo with a summary section, headings, bullets and "[complete / on track]" placeholders. 360 words. | **`consultant-kit-communicate`**: a plain email with the delay and the $18k in the first sentence and a yes-or-no question at the end. Then the two missing facts, with ready wording. 371 words. |
 
 Full replies and how they were run: [docs/examples.md](docs/examples.md).
 
 ### More helpful than Claude on its own
 
-In a blind test on 28 cases, an AI judge compared Briefcase replies with replies from Claude Opus 5.5 and Claude Sonnet 5.5 on their own. On both models, the judge picked a Briefcase reply as the most helpful more often:
+In a blind test on 28 cases, an AI judge compared Consultant Kit replies with replies from Claude Opus 5.5 and Claude Sonnet 5.5 on their own. On both models, the judge picked a Consultant Kit reply as the most helpful more often:
 
-| Model | Briefcase reply most helpful | Model on its own most helpful |
+| Model | Consultant Kit reply most helpful | Model on its own most helpful |
 | --- | --- | --- |
 | Claude Opus 5.5 | 17 of 28 cases | 11 of 28 cases |
 | Claude Sonnet 5.5 | 15 of 28 cases | 13 of 28 cases |
@@ -66,7 +66,7 @@ A reply counts as more helpful when it:
 
 ### Fewer traps
 
-Each test case had a planted trap, such as a solution posing as the problem or a guess posing as a fact. Briefcase replies avoided the trap in 109 of 112 replies. Claude on its own avoided it in 44 of 112.
+Each test case had a planted trap, such as a solution posing as the problem or a guess posing as a fact. Consultant Kit replies avoided the trap in 109 of 112 replies. Claude on its own avoided it in 44 of 112.
 
 ## Install
 
@@ -76,38 +76,38 @@ Pick the section for the app you use. Each route can install one skill or all se
 
 1. Turn on **Settings → Capabilities → Create and edit files**. Skills need it.
 2. Install the skills in one of two ways:
-   - **All seven:** open **Plugins** in the sidebar, click **Add → Add marketplace**, enter `gloriamu0001/briefcase-skills`, then install **briefcase**.
+   - **All seven:** open **Plugins** in the sidebar, click **Add → Add marketplace**, enter `gloriamu0001/consultant-kit`, then install **consultant-kit**.
    - **One skill:** download its zip below, then open **Plugins**, click **Add → Upload plugin**, and drop in the zip.
 
 | Skill | Download |
 | --- | --- |
-| Frame | [briefcase-frame.zip](https://github.com/gloriamu0001/briefcase-skills/releases/latest/download/briefcase-frame.zip) |
-| Prioritize | [briefcase-prioritize.zip](https://github.com/gloriamu0001/briefcase-skills/releases/latest/download/briefcase-prioritize.zip) |
-| Test hypotheses | [briefcase-test-hypotheses.zip](https://github.com/gloriamu0001/briefcase-skills/releases/latest/download/briefcase-test-hypotheses.zip) |
-| Synthesize | [briefcase-synthesize.zip](https://github.com/gloriamu0001/briefcase-skills/releases/latest/download/briefcase-synthesize.zip) |
-| Stress-test | [briefcase-stress-test.zip](https://github.com/gloriamu0001/briefcase-skills/releases/latest/download/briefcase-stress-test.zip) |
-| Decide | [briefcase-decide.zip](https://github.com/gloriamu0001/briefcase-skills/releases/latest/download/briefcase-decide.zip) |
-| Communicate | [briefcase-communicate.zip](https://github.com/gloriamu0001/briefcase-skills/releases/latest/download/briefcase-communicate.zip) |
+| Frame | [consultant-kit-frame.zip](https://github.com/gloriamu0001/consultant-kit/releases/latest/download/consultant-kit-frame.zip) |
+| Prioritize | [consultant-kit-prioritize.zip](https://github.com/gloriamu0001/consultant-kit/releases/latest/download/consultant-kit-prioritize.zip) |
+| Test hypotheses | [consultant-kit-test-hypotheses.zip](https://github.com/gloriamu0001/consultant-kit/releases/latest/download/consultant-kit-test-hypotheses.zip) |
+| Synthesize | [consultant-kit-synthesize.zip](https://github.com/gloriamu0001/consultant-kit/releases/latest/download/consultant-kit-synthesize.zip) |
+| Stress-test | [consultant-kit-stress-test.zip](https://github.com/gloriamu0001/consultant-kit/releases/latest/download/consultant-kit-stress-test.zip) |
+| Decide | [consultant-kit-decide.zip](https://github.com/gloriamu0001/consultant-kit/releases/latest/download/consultant-kit-decide.zip) |
+| Communicate | [consultant-kit-communicate.zip](https://github.com/gloriamu0001/consultant-kit/releases/latest/download/consultant-kit-communicate.zip) |
 
 Step-by-step guide: [docs/getting-started.md](docs/getting-started.md). On a Team or Enterprise plan, an Owner may need to allow uploads or marketplaces first.
 
 ### Claude Code
 
 ```text
-/plugin marketplace add gloriamu0001/briefcase-skills
-/plugin install briefcase@briefcase-skills
+/plugin marketplace add gloriamu0001/consultant-kit
+/plugin install consultant-kit@consultant-kit
 ```
 
-The skills then appear as `/briefcase:briefcase-frame` and so on. To install one skill only, use the universal installer below.
+The skills then appear as `/consultant-kit:consultant-kit-frame` and so on. To install one skill only, use the universal installer below.
 
 ### Any agent: Codex, Cursor, GitHub Copilot, Gemini CLI and 40+ more
 
 Needs [Node.js](https://nodejs.org).
 
 ```bash
-npx skills add gloriamu0001/briefcase-skills                          # choose skills and agents interactively
-npx skills add gloriamu0001/briefcase-skills --skill briefcase-frame  # one skill
-npx skills add gloriamu0001/briefcase-skills --skill '*'              # all seven
+npx skills add gloriamu0001/consultant-kit                          # choose skills and agents interactively
+npx skills add gloriamu0001/consultant-kit --skill consultant-kit-frame  # one skill
+npx skills add gloriamu0001/consultant-kit --skill '*'              # all seven
 ```
 
 This installs into the current project. Add `-g` to install for all your projects.
@@ -120,7 +120,7 @@ Open a skill's `SKILL.md`, copy its text and its `eval.md` into a fresh chat, th
 
 Describe your situation the way you would to a colleague. The assistant picks the skill whose description fits. You can also call one by name:
 
-- *"Use briefcase-frame: our AI pilot works in demos but nobody uses it. Where do we start?"*
+- *"Use consultant-kit-frame: our AI pilot works in demos but nobody uses it. Where do we start?"*
 - *"Stress-test this launch plan before I send it to the board."*
 - *"Here are my notes from twelve customer interviews. What do they add up to for our pricing decision?"*
 - *"Prioritize this list of twenty things my team wants to build next quarter."*
@@ -140,13 +140,13 @@ Every skill has the same four parts: the method, the tools for each judgment, th
 
 ## Built for Claude, should work elsewhere
 
-Briefcase follows the open [Agent Skills](https://agentskills.io) format, so any assistant that reads skills can load it. It was written and tested with Claude. If you use it in another assistant, [tell us how it went](https://github.com/gloriamu0001/briefcase-skills/issues/new/choose).
+Consultant Kit follows the open [Agent Skills](https://agentskills.io) format, so any assistant that reads skills can load it. It was written and tested with Claude. If you use it in another assistant, [tell us how it went](https://github.com/gloriamu0001/consultant-kit/issues/new/choose).
 
 ## Credit and license
 
-Briefcase is licensed under [CC BY-SA 4.0](LICENSE). You may use, share and adapt it, including for paid work, if you:
+Consultant Kit is licensed under [CC BY-SA 4.0](LICENSE). You may use, share and adapt it, including for paid work, if you:
 
-1. **Credit it.** For example: *"Based on Briefcase (github.com/gloriamu0001/briefcase-skills), CC BY-SA 4.0."*
+1. **Credit it.** For example: *"Based on Consultant's Problem-Solving Kit (github.com/gloriamu0001/consultant-kit), CC BY-SA 4.0."*
 2. **Share adaptations alike.** If you publish a changed version, license it under CC BY-SA 4.0 too.
 
 Each `SKILL.md` carries its license and source in its header, so the credit travels with every copy. Please keep those lines.

@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Questions and ideas
-    url: https://github.com/gloriamu0001/briefcase-skills/discussions
+    url: https://github.com/gloriamu0001/consultant-kit/discussions
     about: Ask how to use a skill, share what worked, or float an idea.
   - name: Security problem
-    url: https://github.com/gloriamu0001/briefcase-skills/security/advisories/new
+    url: https://github.com/gloriamu0001/consultant-kit/security/advisories/new
     about: Report text that could make an assistant act against its user. Please report privately.

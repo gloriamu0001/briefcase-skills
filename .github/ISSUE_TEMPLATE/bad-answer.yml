@@ -6,7 +6,7 @@ body:
     id: skill
     attributes:
       label: Skill
-      options: [briefcase-frame, briefcase-prioritize, briefcase-test-hypotheses, briefcase-synthesize, briefcase-stress-test, briefcase-decide, briefcase-communicate]
+      options: [consultant-kit-frame, consultant-kit-prioritize, consultant-kit-test-hypotheses, consultant-kit-synthesize, consultant-kit-stress-test, consultant-kit-decide, consultant-kit-communicate]
     validations: {required: true}
   - type: input
     id: assistant

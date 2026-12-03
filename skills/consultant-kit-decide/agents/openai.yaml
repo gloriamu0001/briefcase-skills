@@ -1,0 +1,4 @@
+interface:
+  display_name: "/consultant-kit-decide"
+  short_description: "Write a one-page memo that gets a choice made."
+  default_prompt: "Use /consultant-kit-decide on this choice: which option do I take, what would reverse it, and what do I ask for?"

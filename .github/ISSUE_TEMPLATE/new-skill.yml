@@ -1,5 +1,5 @@
 name: New skill idea
-description: Suggest a problem-solving move Briefcase does not cover yet.
+description: Suggest a problem-solving move Consultant Kit does not cover yet.
 labels: ["idea"]
 body:
   - type: textarea

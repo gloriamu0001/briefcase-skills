@@ -1,4 +1,0 @@
-interface:
-  display_name: "/briefcase-prioritize"
-  short_description: "Rank a list by what each item would change."
-  default_prompt: "Use /briefcase-prioritize on this list: what do I do first, what do I leave out, and when do I stop?"

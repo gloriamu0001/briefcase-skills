@@ -1,9 +1,9 @@
 ---
-name: briefcase-stress-test
+name: consultant-kit-stress-test
 description: "Attacks a finished plan, recommendation or argument before the user commits to it: finds the assumptions it leans on that rest on a guess, shows how it would fail, and gives a verdict of proceed, revise or stop with at most three holes and a fix for each. Use when the user asks to stress-test, pressure-test, red-team, poke holes in or play devil's advocate on a plan or proposal, asks what they are missing or what could go wrong, or is about to sign, spend, announce or send something that is hard to undo. Not for proofreading or improving the writing, not for a first hunch that still needs a test designed, and not for a cheap choice that is easy to undo."
 license: CC-BY-SA-4.0
 metadata:
-  source: "https://github.com/gloriamu0001/briefcase-skills"
+  source: "https://github.com/gloriamu0001/consultant-kit"
 ---
 
 # Stress-test
