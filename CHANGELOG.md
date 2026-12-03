@@ -4,6 +4,8 @@ All notable changes to Consultant Kit are listed here. Versions follow [semantic
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-03
+
 - `consultant-kit-test-hypotheses`: other possible causes now become conditions that rule them out, and the reply still commits to one answer.
 
 ## [1.0.0] - 2026-12-03
