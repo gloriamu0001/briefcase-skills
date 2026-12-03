@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Briefcase: problem-solving skills for your AI assistant</title>
+<meta name="description" content="Seven problem-solving moves from consulting practice, packaged as skills for Claude and other AI assistants. Free, open, and installable in a few clicks.">
+<meta property="og:title" content="Briefcase: problem-solving skills for your AI assistant">
+<meta property="og:description" content="Frame the real question, decide what to skip, test your hunch, stress-test your plan, write the memo. Seven skills for Claude and other assistants.">
+<meta property="og:image" content="https://gloriamu0001.github.io/briefcase-skills/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --leather: #4E1A26;
+    --leather-deep: #3A121C;
+    --brass: #B8923F;
+    --paper: #F6F7F9;
+    --sheet: #FFFFFF;
+    --ink: #1C2330;
+    --ink-soft: #4A5466;
+    --rule: #D9DDE4;
+    --t1: #7A9A8C; --t2: #6F86A8; --t3: #C9A24A; --t4: #A56C5B;
+    --t5: #8A7BA6; --t6: #5E8C93; --t7: #B07A3E;
+    --serif: "Young Serif", Georgia, serif;
+    --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.6 var(--sans); }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; border-radius: 2px; }
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+  .measure { max-width: 38rem; }
+
+  /* Hero: the closed case */
+  .case { background: var(--leather); color: #F3ECE6; position: relative; overflow: hidden; }
+  .case::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 10px; background: var(--leather-deep); }
+  .case .wrap { padding-top: 2rem; padding-bottom: 5.5rem; }
+  .top { display: flex; justify-content: space-between; align-items: center; font-size: .95rem; }
+  .top a { text-decoration: none; opacity: .85; }
+  .top a:hover { opacity: 1; text-decoration: underline; }
+  .handle { width: 7.5rem; height: 2.4rem; border: 6px solid var(--brass); border-bottom: 0; border-radius: 1.2rem 1.2rem 0 0; margin: 3.5rem 0 0; }
+  h1 { font: 400 clamp(3.2rem, 9vw, 6.5rem)/0.95 var(--serif); margin: .35rem 0 0; letter-spacing: -0.01em; }
+  .clasp { display: flex; align-items: center; gap: .9rem; margin: 1.6rem 0 1.8rem; }
+  .clasp span { display: block; height: 4px; background: var(--brass); flex: 0 0 4.5rem; }
+  .clasp i { display: block; width: 1.1rem; height: 1.6rem; border: 3px solid var(--brass); border-radius: 3px; }
+  .lede { font: 400 clamp(1.3rem, 2.6vw, 1.75rem)/1.35 var(--serif); max-width: 34rem; margin: 0; }
+  .sub { color: #E2D3CB; max-width: 34rem; margin: 1rem 0 2rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: .8rem; }
+  .btn { display: inline-block; padding: .8rem 1.3rem; border-radius: 6px; font-weight: 600; text-decoration: none; }
+  .btn-brass { background: var(--brass); color: var(--leather-deep); }
+  .btn-brass:hover { background: #CBA552; }
+  .btn-line { border: 2px solid #E2D3CB; color: #F3ECE6; }
+  .btn-line:hover { background: rgba(255,255,255,.08); }
+
+  section { padding: 4.5rem 0; }
+  h2 { font: 400 clamp(1.9rem, 4vw, 2.6rem)/1.15 var(--serif); margin: 0 0 1rem; }
+  h3 { font: 700 1.1rem/1.3 var(--sans); margin: 0 0 .4rem; }
+  p { margin: 0 0 1rem; }
+
+  /* The binder: seven index tabs */
+  .binder { margin-top: 2.2rem; }
+  .tabs { display: flex; gap: 4px; overflow-x: auto; padding: 0 2px; scrollbar-width: thin; }
+  .tab { flex: 1 0 auto; min-width: 8.5rem; border: 0; cursor: pointer; font: 600 .98rem/1.2 var(--sans); color: #fff; padding: .85rem 1rem .75rem; border-radius: 10px 10px 0 0; text-align: left; transform: translateY(6px); transition: transform .15s ease; }
+  .tab:hover { transform: translateY(2px); }
+  .tab[aria-selected="true"] { transform: translateY(0); }
+  .tab:nth-child(1){background:var(--t1)} .tab:nth-child(2){background:var(--t2)} .tab:nth-child(3){background:var(--t3);color:var(--ink)}
+  .tab:nth-child(4){background:var(--t4)} .tab:nth-child(5){background:var(--t5)} .tab:nth-child(6){background:var(--t6)} .tab:nth-child(7){background:var(--t7)}
+  .sheet { background: var(--sheet); border-top: 8px solid var(--tabc, var(--t1)); border-radius: 0 0 8px 8px; box-shadow: 0 1px 0 var(--rule), 0 18px 40px -24px rgba(28,35,48,.35); padding: 2.2rem clamp(1.2rem, 4vw, 3rem) 2.4rem; }
+  .sheet[hidden] { display: none; }
+  .sheet-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.2rem 3rem; }
+  .sheet h3 { color: var(--ink-soft); font-weight: 600; font-size: .95rem; }
+  .sheet .say { font: 400 1.3rem/1.4 var(--serif); margin: 0; }
+  .sheet .get { margin: 0; }
+  .sheet .file { grid-column: 1 / -1; border-top: 1px solid var(--rule); padding-top: 1.1rem; font-size: .95rem; color: var(--ink-soft); }
+  .sheet code { font-size: .92em; background: #EEF0F4; padding: .1em .35em; border-radius: 4px; }
+
+  /* Install */
+  .install { background: var(--sheet); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  .paths { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; margin-top: 2rem; }
+  .path { min-width: 0; }
+  .path ol { padding-left: 1.2rem; margin: .6rem 0 0; }
+  .path li { margin-bottom: .45rem; }
+  .path .who { color: var(--ink-soft); font-size: .95rem; margin-bottom: .6rem; }
+  pre { background: var(--ink); color: #E8ECF2; padding: 1rem 1.1rem; border-radius: 6px; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .88rem; line-height: 1.55; margin: .6rem 0; }
+  .note { font-size: .95rem; color: var(--ink-soft); }
+
+  /* Honest limits */
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+  .plain li { margin-bottom: .55rem; }
+
+  footer { background: var(--leather-deep); color: #E2D3CB; padding: 2.5rem 0; font-size: .95rem; }
+  footer a { color: #F3ECE6; }
+
+  @media (max-width: 52rem) {
+    .sheet-grid, .paths, .two { grid-template-columns: 1fr; }
+    .paths { gap: 2rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="case">
+  <div class="wrap">
+    <nav class="top" aria-label="Site">
+      <strong>Briefcase</strong>
+      <a href="https://github.com/gloriamu0001/briefcase-skills">View on GitHub</a>
+    </nav>
+    <div class="handle" aria-hidden="true"></div>
+    <h1>Briefcase</h1>
+    <div class="clasp" aria-hidden="true"><span></span><i></i><span></span></div>
+    <p class="lede">Seven problem-solving moves from consulting practice, packaged as skills for your AI assistant.</p>
+    <p class="sub">AI can do almost anything to an averagely good level. Doing it excellently still takes expertise. Briefcase gives your assistant the moves a good consultant makes. Free and open.</p>
+    <div class="actions">
+      <a class="btn btn-brass" href="#install">Install in Claude</a>
+      <a class="btn btn-line" href="#skills">See the seven skills</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="skills">
+    <div class="wrap">
+      <div class="measure">
+        <h2>One move per skill</h2>
+        <p>Each skill does one job and works on its own. You don't need to learn a method or name the skill. Describe your problem the way you would to a colleague, and your assistant picks the skill that fits.</p>
+      </div>
+
+      <div class="binder">
+        <div class="tabs" role="tablist" aria-label="The seven skills">
+          <button class="tab" role="tab" id="tab-frame" aria-controls="p-frame" aria-selected="true">Frame</button>
+          <button class="tab" role="tab" id="tab-prioritize" aria-controls="p-prioritize" aria-selected="false" tabindex="-1">Prioritize</button>
+          <button class="tab" role="tab" id="tab-test" aria-controls="p-test" aria-selected="false" tabindex="-1">Test hypotheses</button>
+          <button class="tab" role="tab" id="tab-synth" aria-controls="p-synth" aria-selected="false" tabindex="-1">Synthesize</button>
+          <button class="tab" role="tab" id="tab-stress" aria-controls="p-stress" aria-selected="false" tabindex="-1">Stress-test</button>
+          <button class="tab" role="tab" id="tab-decide" aria-controls="p-decide" aria-selected="false" tabindex="-1">Decide</button>
+          <button class="tab" role="tab" id="tab-comm" aria-controls="p-comm" aria-selected="false" tabindex="-1">Communicate</button>
+        </div>
+
+        <div class="sheet" role="tabpanel" id="p-frame" aria-labelledby="tab-frame" style="--tabc:var(--t1)">
+          <div class="sheet-grid">
+            <div><h3>When you say</h3><p class="say">"Our AI pilot works in demos but nobody uses it. My manager wants a plan. Where do I start?"</p></div>
+            <div><h3>You get</h3><p class="get">The one question whose answer would settle the decision, what is in and out of scope, and the parts to work through, each with what would answer it.</p></div>
+            <p class="file">Skill file: <code>briefcase-frame</code></p>
+          </div>
+        </div>
+        <div class="sheet" role="tabpanel" id="p-prioritize" aria-labelledby="tab-prioritize" style="--tabc:var(--t2)" hidden>
+          <div class="sheet-grid">
+            <div><h3>When you say</h3><p class="say">"My team wants to build twenty things next quarter. What do we do first?"</p></div>
+            <div><h3>You get</h3><p class="get">What to start first, what to leave out on purpose, and when to stop, ranked by what each item would change.</p></div>
+            <p class="file">Skill file: <code>briefcase-prioritize</code></p>
+          </div>
+        </div>
+        <div class="sheet" role="tabpanel" id="p-test" aria-labelledby="tab-test" style="--tabc:var(--t3)" hidden>
+          <div class="sheet-grid">
+            <div><h3>When you say</h3><p class="say">"I think customers churn because onboarding is too long. How do I check before we rebuild it?"</p></div>
+            <div><h3>You get</h3><p class="get">The two or three things that must be true for your hunch to hold, and the cheapest tests that could prove it wrong, with the result that would kill it fixed in advance.</p></div>
+            <p class="file">Skill file: <code>briefcase-test-hypotheses</code></p>
+          </div>
+        </div>
+        <div class="sheet" role="tabpanel" id="p-synth" aria-labelledby="tab-synth" style="--tabc:var(--t4)" hidden>
+          <div class="sheet-grid">
+            <div><h3>When you say</h3><p class="say">"Here are notes from twelve customer interviews. What do they mean for our pricing decision?"</p></div>
+            <div><h3>You get</h3><p class="get">Which way the material points, in at most three claims, each with its evidence and what it means for your choice. Not a summary.</p></div>
+            <p class="file">Skill file: <code>briefcase-synthesize</code></p>
+          </div>
+        </div>
+        <div class="sheet" role="tabpanel" id="p-stress" aria-labelledby="tab-stress" style="--tabc:var(--t5)" hidden>
+          <div class="sheet-grid">
+            <div><h3>When you say</h3><p class="say">"Poke holes in this launch plan before I send it to the board."</p></div>
+            <div><h3>You get</h3><p class="get">The guesses the plan leans on, how it would fail, at most three holes with a fix for each, and a verdict: proceed, revise or stop.</p></div>
+            <p class="file">Skill file: <code>briefcase-stress-test</code></p>
+          </div>
+        </div>
+        <div class="sheet" role="tabpanel" id="p-decide" aria-labelledby="tab-decide" style="--tabc:var(--t6)" hidden>
+          <div class="sheet-grid">
+            <div><h3>When you say</h3><p class="say">"Help me write up whether we hire a contractor or delay the launch, for my VP."</p></div>
+            <div><h3>You get</h3><p class="get">A one-page decision memo with fair options, one recommendation, and the result that would show it was wrong.</p></div>
+            <p class="file">Skill file: <code>briefcase-decide</code></p>
+          </div>
+        </div>
+        <div class="sheet" role="tabpanel" id="p-comm" aria-labelledby="tab-comm" style="--tabc:var(--t7)" hidden>
+          <div class="sheet-grid">
+            <div><h3>When you say</h3><p class="say">"Clean up this update to leadership. It has a delay and a budget ask in it."</p></div>
+            <div><h3>You get</h3><p class="get">A message where the reader knows from the first lines what you ask and any bad news, with the rest in the order they need it.</p></div>
+            <p class="file">Skill file: <code>briefcase-communicate</code></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" class="install">
+    <div class="wrap">
+      <div class="measure">
+        <h2>Install in a few clicks</h2>
+        <p>Pick the app you use. Every route lets you add one skill or all seven.</p>
+      </div>
+      <div class="paths">
+        <div class="path">
+          <h3>Claude app</h3>
+          <p class="who">claude.ai, Claude Desktop or Cowork. No terminal.</p>
+          <ol>
+            <li>Turn on <strong>Settings, Capabilities, Create and edit files</strong>.</li>
+            <li>For all seven: open <strong>Plugins</strong>, then <strong>Add, Add marketplace</strong>, and enter <code>gloriamu0001/briefcase-skills</code>.</li>
+            <li>For one skill: <a href="https://github.com/gloriamu0001/briefcase-skills#claude-app-claudeai-claude-desktop-cowork-no-terminal">download its zip</a>, then open <strong>Plugins</strong>, then <strong>Add, Upload plugin</strong>, and drop it in.</li>
+          </ol>
+          <p class="note"><a href="https://github.com/gloriamu0001/briefcase-skills/blob/main/docs/getting-started.md">Step-by-step guide</a></p>
+        </div>
+        <div class="path">
+          <h3>Claude Code</h3>
+          <p class="who">Type these in a Claude Code session.</p>
+<pre>/plugin marketplace add gloriamu0001/briefcase-skills
+/plugin install briefcase@briefcase-skills</pre>
+          <p class="note">For one skill only, use the command in the next column.</p>
+        </div>
+        <div class="path">
+          <h3>Codex, Cursor, Copilot and more</h3>
+          <p class="who">Any assistant that reads Agent Skills. Needs Node.js.</p>
+<pre>npx skills add gloriamu0001/briefcase-skills</pre>
+          <p class="note">Add <code>--skill briefcase-frame</code> for one skill, or <code>-g</code> to install for all your projects.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap two">
+      <div>
+        <h2>What's in the case</h2>
+        <ul class="plain">
+          <li><strong>No personas.</strong> No "you are a world-class consultant".</li>
+          <li><strong>Guesses named, not stated as fact.</strong> The reply ends with what it assumed.</li>
+          <li><strong>Proportionate.</strong> A small question gets a short answer.</li>
+          <li><strong>A self-check</strong> the assistant runs before it replies.</li>
+          <li><strong>Text only.</strong> No scripts and no tool permissions. You can read every line before you install.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>More helpful than Claude on its own</h2>
+        <p>In a blind test on 28 cases, an AI judge chose Briefcase replies as the most helpful more often than replies from Claude Opus 5.5 and Claude Sonnet 5.5 on their own.</p>
+        <p>Helpful means the reply addresses your real problem, gives steps you can act on, contains nothing wrong or made up, and suits you in length and format.</p>
+        <p>Each case also had a planted trap. Briefcase replies avoided it in 109 of 112 replies; Claude on its own did in 44 of 112. Briefcase is built for Claude and should work in other assistants.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Briefcase is free to use, share and adapt under <a href="https://github.com/gloriamu0001/briefcase-skills/blob/main/LICENSE">CC BY-SA 4.0</a>. Credit it and share your changes alike.</p>
+    <p><a href="https://github.com/gloriamu0001/briefcase-skills">Source on GitHub</a>. <a href="https://github.com/gloriamu0001/briefcase-skills/issues/new/choose">Report a problem or idea</a>. <a href="https://github.com/gloriamu0001/briefcase-skills/blob/main/docs/privacy.md">Privacy</a>.</p>
+  </div>
+</footer>
+
+<script>
+  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  function select(tab) {
+    tabs.forEach(t => {
+      const on = t === tab;
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+  }
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => select(t));
+    t.addEventListener('keydown', e => {
+      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!d) return;
+      const n = tabs[(i + d + tabs.length) % tabs.length];
+      select(n); n.focus(); e.preventDefault();
+    });
+  });
+</script>
+</body>
+</html>
