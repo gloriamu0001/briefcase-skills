@@ -12,7 +12,7 @@ For a small case, stop here. The rest apply to a memo.
 5. On the review date, could you tell from the page whether to continue or reverse?
 6. Would the result in the reversal condition show that the recommended option was the wrong choice?
 7. Could the user take anything you supplied for their own fact? Hedge it in plain words. The tag [assumption] appears nowhere.
-8. For a hard choice, is there one plain prediction sentence?
+8. For a hard choice, is there one plain prediction sentence, with no label and no instruction to save it?
 9. Is the user's voice used only in a page for another decider?
-10. Read the reply as the user. Does it answer what they asked, lead with the answer, and end with a step they could take today?
+10. Read the reply as the user. Does it give what they asked for, in that shape (a memo if they asked for one), lead with the answer, and end with a step they could take today?
 11. Is it free of filled-in forms, method labels and stock sentences?

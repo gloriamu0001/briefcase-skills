@@ -14,8 +14,7 @@ A decision memo makes one choice easy to make now and possible to judge later.
 
 - **No decision yet.** If you cannot tell what is being decided, ask and wait, because a memo on a guessed decision argues the wrong choice.
 - **Other gaps.** Assume anything else that is missing, such as who decides or by when, and say it is your guess.
-- **Whose choice.** When someone other than the user has the final say, write a proposal the user takes to them.
-- **Two forms.** A write-up for someone else to decide on: the user's voice, ready to hand over, your notes outside it. A choice the user makes or talks over with family: speak to the user as "you", with no memo.
+- **Two forms.** A write-up for someone else to decide on: the user's voice, ready to hand over, your notes outside it. A choice the user makes or talks over with family: speak to the user as "you", with no memo, unless they ask for one.
 
 ## How hard is it to undo?
 
@@ -35,8 +34,7 @@ Judge this first, because it sets the size of the reply.
 - **Same form.** Give the favored option the same form as the others: a name, one line and its main trade-off.
 - **Do nothing.** It is always an option, so "should we do X?" is a choice between X and doing nothing.
 - **No argument in the list.** Use neutral words and keep the reasons for the recommendation. Praise or a verdict copied from the user loses the reader who favors another option.
-- **Weighted table.** With three or more options that share criteria, you may compare them in a table first. A compact side-by-side table of the options' facts may go in the reply. Weights and scores stay out.
-- **Weights in words.** Write "matters most", because a numeric weight looks measured when it is a judgment.
+- **Side by side.** With three or more options, give a compact table of their facts in the reply: cost, what each gives, how hard to undo. Weights and scores stay out: write "matters most", because a number looks measured when it is a judgment.
 
 - Weak: "Option B: keep renting, which wastes money."
 - Strong: "Option B: rent two more years. Keeps savings free and delays ownership."
@@ -44,7 +42,7 @@ Judge this first, because it sets the size of the reply.
 ## One recommendation
 
 - **One option.** Recommend the one the user's facts support, without waiting for certainty, because "it depends" and "we need more information" hand the choice back.
-- **Asked to argue a favorite.** Say above the page which option the facts support and the fact that decides it. Then look for an honest version of the favorite: a hybrid, or a condition under which it wins. If one stands, recommend it. If none does, recommend what the facts support and give the honest arguments for the favorite. Every fact against it stays on the page.
+- **Asked to argue a favorite.** Say above the page which option the facts support and the fact that decides it. Then look for an honest version of the favorite: a hybrid that keeps what the facts say must not be lost, paid for from the user's figures, or a condition under which it wins. If one stands, recommend it. If none does, recommend what the facts support and give the honest arguments for the favorite. Every fact against it stays on the page.
 - **An unknown.** It becomes the observation in the reversal condition.
 - **The unknown it rests on.** When the recommendation rests on an unknown and the choice is hard to undo, settle it before the point of no return:
   1. Name the check: who finds out what, by which date.
@@ -55,7 +53,7 @@ Judge this first, because it sets the size of the reply.
 
 - **Before the outcome.** Write the reversal condition before anyone knows the outcome, because afterwards any result can be explained away.
 - **Proves it wrong.** The observation is one that would show the recommended option was the wrong choice, so it tests the main reason for it. The recommendation flips to the option that result favors.
-- **Seen or counted.** The observation is something a person could see or count by the review date, the day the user continues or reverses. An event such as "before exchange" can stand in for the date.
+- **Seen or counted.** The observation is something a person could see or count by the review date, the day the user continues or reverses. An event such as "before exchange" can stand in for the date. If no number of the user's fits as a threshold, use an event, such as the grant refused.
 - **Exception.** Name the one case in which that result would not count, so that nobody argues it on the review date.
 - **One threshold.** When the result of the check before committing is also what would reverse the choice, state it once, here, with a review date before the point of no return.
 
@@ -85,22 +83,20 @@ The reply holds, in sentences:
 
 - The choice, who decides and by when.
 - How hard it is to undo, in one sentence, with the head that decides it.
-- The facts the decider lacks, in two or three sentences.
+- The facts the decider lacks, in two or three sentences. For money, show the sums: each option's cost over the same period, the cash needed against what is available, and the result if the main unknown goes badly.
 - The options, each in the same form, doing nothing included.
 - The recommendation, its main reason, and the cost accepted for the gain.
 - For a hard choice, the check on the unknown it rests on, with the result that changes it.
-- The reversal condition and its exception, in one sentence.
+- The reversal condition and its exception, in one sentence, and for a hard choice the prediction.
 - The yes-or-no ask with its date and first step, or the user's own first action.
-- For a hard choice, the prediction to keep.
 
-End in this order: the ask or first action, the prediction, then any "I've assumed" line.
+End with the ask or first action, then any "I've assumed" line.
 
 Also:
 
-- **Fit the case.** Reword a sentence where the case needs it and drop a part it does not need.
+- **Fit the case.** Drop a part the case does not need.
 - **No working.** The five-heads check, weights and scores and notes on where a fact came from stay out.
-- **Once.** Say each thing once, caveats included.
-- **Short form.** For a small case, give the pick, or "either", with the main reason, and what undoing it takes, in about 150 words. If the user asked for a memo, add a line saying this choice does not need one.
+- **Short form.** For a small case, give the pick, or "either", with the main reason, and what undoing it takes, in about 150 words, as a short memo if they asked for one.
 
 Illustrative and invented, for a youth theater committee:
 
@@ -126,6 +122,6 @@ Do you agree to book the Regent? I need your yes or no on May 12. On a yes, I pa
   - A figure worked out from the user's numbers needs no hedge. Show the sum.
   - Use today's date, if you know it, to check the user's dates. Do not present it as theirs.
 - **Few figures of your own.** Supply one only when the choice turns on it, because a page crowded with guesses goes unread.
-- **Prediction to keep.** For a hard choice, end with one plain sentence the user can save: what you expect to see by the review date if the choice is right, and how sure you are. Tell them to date it and never edit it, because an edited prediction always turns out right. Leave it out of a family matter.
+- **Prediction.** For a hard choice, one plain sentence after the reversal condition: what you expect to see by the review date if the choice is right, and how sure you are. No label, and no instruction to save it. Leave it out of a family matter.
 
 Before you send, answer every check in `eval.md` and fix each "no".

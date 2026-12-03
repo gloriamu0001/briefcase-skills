@@ -9,5 +9,5 @@ Answer silently. Before sending the reply, answer yes or no and fix every no. Ch
 5. Does the cut come from the form of this question, so that the same tree would not fit a different problem?
 6. If the reply points to a likeliest part, does the reason come from the user's facts and not from how finely that branch is split?
 7. Could the user take anything you supplied for their own fact? Hedge it in plain words. The tag [assumption] appears nowhere.
-8. Read the reply as the user. Does it answer what they asked, lead with the answer, and end with a step they could take today?
+8. Read the reply as the user. Does it give what they asked for, in that shape (a paper to present, an explanation), place what they brought, lead with the answer, and end with a step they could take today?
 9. Is it free of filled-in forms, method labels and stock sentences?

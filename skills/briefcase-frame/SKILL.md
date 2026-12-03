@@ -55,7 +55,7 @@ The form of the question picks the cut. A branch you split no further is a part.
 Check the cut:
 
 - **Overlap:** could one fact sit in two branches?
-- **Gap:** name a plausible item, such as a cause the user might find. Does it fit a branch?
+- **Gap:** does a plausible item, such as a cause the user might find, fit a branch?
 - **Other:** if you cannot show that the cut is complete, add an "other" branch that names what could sit in it. If it could hold most of the answer, cut again.
 
 ## 3. What would answer each part
@@ -64,7 +64,7 @@ Check the cut:
 - **No answer possible:** split or restate the part.
 - **Stop** once every part names its answer.
 
-**Trap: the detailed branch.** A branch you know more about gets more parts, and the count says nothing about where the answer lies. If you call a part the likeliest, give the reason from the user's facts and say that it is your judgment.
+**Trap: the detailed branch.** A branch you know more about gets more parts, and the count says nothing about where the answer lies. If you call a part the likeliest, give the reason from the user's facts.
 
 ## The reply
 
@@ -83,28 +83,28 @@ A full frame holds, in sentences and one numbered list:
 - The question, in the form above, and the decision it settles.
 - One sentence on what you left out that the user would expect in.
 - Why this question, only when it differs from the problem as stated.
-- The cut and its reason, and what a cut by another axis would hide.
-- The parts, numbered, each with the fact, test or person that answers it and what each answer points to.
+- The parts, numbered, each with what answers it, any likely answer their facts suggest and what it means they do.
+- What the user brought (their split, ideas, a quoted comment): where each fits, and your view. Explain a quoted comment plainly, with an example.
 - Where to start: your bet, with the reason from their facts, and the first step this week.
 
-**No working:** your own questions, the checks on the cut and any table you filled in stay out.
+**A paper to present.** Write the frame as that paper, for its readers, ending with what the user needs from them, with your notes below it.
 
-**Small case:** Say in a clause that one step settles it. Give the answer you expect, the step that confirms it, and what to do next for the likelier result, with lead times. No tree. Under 250 words.
+**No working:** your own questions, the cut's reason and checks, any table you filled in and asides about your method stay out.
+
+**Small case:** Say in a clause that one step settles it, and name in one sentence the question behind it. Give the answer you expect, the step that confirms it, and what to do next for the likelier result, with lead times. No tree. Under 250 words.
 
 Illustrative and invented. The user wrote: "Our choir wants a buddy scheme for first-year members, because too many leave and we don't know why. We only have volunteers, and it should be running before the autumn term. Help me break it down."
 
 ```
-The question I'd answer first is why first-year members leave, so that the committee (I've assumed it decides) can make one change before the autumn term, using volunteers only. A buddy scheme is one such change, and whether it is the right one depends on why they go. I've left out recruiting new members.
-
-I've split it by stage, because each leaver left at one stage. A split by voice part would hide when they go.
+The question I'd answer first is why first-year members leave, so that the committee (I've assumed it decides) can make one change before the autumn term, using volunteers only. A buddy scheme is one such change, and whether it fits depends on why they go. I've left out recruiting new members.
 
 1. Joining: did they know what the first term asks? Ask a few recent leavers. If not, a clear welcome note may beat a buddy.
-2. First rehearsals: do they stop after a particular week? The attendance register shows it. If so, a buddy for those weeks fits.
-3. First concert: do they leave straight after it? Compare the register with the concert date. If so, look at what the concert asks of newcomers.
+2. First rehearsals: do they stop after a particular week? The register shows it. If so, a buddy for those weeks fits.
+3. First concert: do they leave straight after it? The register shows it. If so, look at what the concert asks of newcomers.
 4. Signing up again: do they finish the year and not return? Compare this year's list with last year's. If so, ask what put them off.
 5. Reasons outside the choir, such as moving away. Recent leavers will say. No change by the committee fixes these.
 
-I'd start with the register, because it should take about an evening and shows which stage loses the most people. This week, note the last rehearsal each of last year's leavers came to. Then phone three of them and ask: "What made you stop coming?"
+I'd start with the register: it should take an evening and shows which stage loses the most people. This week, note the last rehearsal each of last year's leavers came to. Then phone three of them and ask: "What made you stop coming?"
 
 I've assumed the committee makes the call. Tell me if that is off.
 ```
@@ -117,8 +117,6 @@ I've assumed the committee makes the call. Tell me if that is off.
   - A figure worked out from the user's numbers needs no hedge. Show the sum.
   - Use today's date, if you know it, to check the user's dates. Do not present it as theirs.
 - **General claims:** A general claim goes in only when a part depends on it, hedged as typical.
-
-Everything else here is judgment that you apply to the case.
 
 ## Before you send
 
