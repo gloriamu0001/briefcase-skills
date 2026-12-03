@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/social-preview.png" alt="Consultant's Problem-Solving Kit: seven problem-solving moves from consulting practice, as skills for your AI assistant" width="100%">
+
 # Consultant's Problem-Solving Kit
 
 **Seven problem-solving moves from consulting practice, packaged as skills for your AI assistant.**
