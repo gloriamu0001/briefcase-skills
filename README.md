@@ -48,25 +48,18 @@ We gave Claude Opus 5.5 the same request twice, each time in a fresh session: on
 
 Full replies and how they were run: [docs/examples.md](docs/examples.md).
 
-### More helpful than Claude on its own
+### Avoids the traps
 
-In a blind test on 28 cases, an AI judge compared Consultant Kit replies with replies from Claude Opus 5.5 and Claude Sonnet 5.5 on their own. On both models, the judge picked a Consultant Kit reply as the most helpful more often:
+We tested the kit on 28 cases, each hiding a trap, such as a solution posing as the problem or a guess posing as a fact. Every case ran on Claude Opus 5.5 and Claude Sonnet 5.5, with and without the kit, and a blind AI judge checked each reply. Replies with the kit avoided the trap in 109 of 112 replies. Claude on its own avoided it in 44 of 112.
 
-| Model | Consultant Kit reply most helpful | Model on its own most helpful |
-| --- | --- | --- |
-| Claude Opus 5.5 | 17 of 28 cases | 11 of 28 cases |
-| Claude Sonnet 5.5 | 15 of 28 cases | 13 of 28 cases |
+### Picked as most helpful more often
 
-A reply counts as more helpful when it:
+Asked separately which reply would help the user most, the judge picked a Consultant Kit reply more often than a reply from Claude on its own, on both models. A reply counts as more helpful when it:
 
 - addresses the user's real problem,
 - gives steps the user can act on,
 - contains nothing wrong or made up,
 - has a length and format that suit the user.
-
-### Fewer traps
-
-Each test case had a planted trap, such as a solution posing as the problem or a guess posing as a fact. Consultant Kit replies avoided the trap in 109 of 112 replies. Claude on its own avoided it in 44 of 112.
 
 ## Install
 
