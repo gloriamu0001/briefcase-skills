@@ -1,6 +1,6 @@
 # Decide eval
 
-Before you send the reply, answer yes or no and fix every "no".
+Answer silently. Before you send the reply, answer yes or no and fix every "no".
 
 1. If the case is small, is the reply the short form and nothing more?
 
@@ -11,6 +11,8 @@ For a small case, stop here. The rest apply to a memo.
 4. Is the recommended option the one the user's own facts support, the facts against their favorite included?
 5. On the review date, could you tell from the page whether to continue or reverse?
 6. Would the result in the reversal condition show that the recommended option was the wrong choice?
-7. Does every figure, date, name and threshold that came from you carry its mark? Today's date and a cost you supplied are the easiest to miss.
-8. Is the log line one line with five fields, under the instruction to keep it and never edit it?
-9. Does "I" mean the same person in every line of the memo?
+7. Could the user take anything you supplied for their own fact? Hedge it in plain words. The tag [assumption] appears nowhere.
+8. For a hard choice, is there one plain prediction sentence?
+9. Is the user's voice used only in a page for another decider?
+10. Read the reply as the user. Does it answer what they asked, lead with the answer, and end with a step they could take today?
+11. Is it free of filled-in forms, method labels and stock sentences?

@@ -15,20 +15,20 @@ A problem is well framed when answering one question would settle the decision t
 You need the situation and the decision: what will be decided, who decides and by when.
 
 - **No situation:** ask for it and wait.
-- **Unclear decision:** frame on the likeliest one and mark it, because the user corrects a draft faster than they answer a list of questions.
-- **Small case:** if one step would answer the question, or the choice is cheap and easy to undo, send the short form and stop, because a frame costs more reading than the step costs to do.
+- **Unclear decision:** frame on the likeliest one and say it is your guess, because the user corrects a draft faster than they answer a list of questions.
+- **Small case:** if one step would answer the question, or the choice is cheap and easy to undo, send the small-case reply and stop, because a frame costs more reading than the step costs to do.
 
 ## 1. Which problem
 
 The problem as stated is one of several the user could solve.
 
-1. **Ask what it is for,** and answer from the user's words or with a marked assumption.
+1. **Ask what it is for,** and answer from the user's words, or say it is your guess.
    - A solution: "What outcome is this for? What else would get it?"
    - A symptom: "To what end?"
    - A vague aim: "What specifically fails?"
 2. **Choose one problem.** The answer gives a second problem, wider or narrower. Choose the one whose answer would settle the decision, and say why. If the solution is already decided, frame how to deliver it.
 3. **Write the question:** "[Should / How can / Why does] [who] [what] by [when], within [constraint]?"
-   - **Who, when, constraint:** always all three. Where the user gave none, supply the likeliest and mark it, or say that none was given.
+   - **Who, when, constraint:** always all three. Where the user gave none, supply the likeliest and say it is your guess, or say that none was given.
    - **Action:** the decider knows what to do once it is answered. A "why" question passes when the cause would settle what to do.
    - **Evidence** can settle it, so that the work can end.
 4. **State the scope:** what is in and what is out.
@@ -47,7 +47,7 @@ The form of the question picks the cut. A branch you split no further is a part.
 | "Which of A, B, C?" | Criteria, with options under each | It compares like with like |
 | "How can I reach X?" | Levers, the things the decider can change | Only after the "why" is known |
 
-- **Why before how:** if nobody knows why the goal is out of reach, frame the "why" first. Say under "Why this question" that the levers follow from its answer.
+- **Why before how:** if nobody knows why the goal is out of reach, frame the "why" first. Say that the levers follow from its answer.
 - **Causes and fixes in separate trees:** a fix beside a cause assumes that cause is the real one before anything has shown it.
 
 **Trap: the standard tree.** Revenue and cost, or people, process and technology, forced onto a problem it does not fit.
@@ -68,58 +68,55 @@ Check the cut:
 
 ## The reply
 
-- **No working:** your own questions, the checks on the cut and any table you filled in stay out. Say each thing once.
-- **One line each** for every slot and part, so that the user sees the whole frame at once. Drop a slot the case does not need.
-- **Ordinary case, 400 to 600 words:** in this range blind judges found every needed point and no padding. The short end still holds the full question, the decision, the scope, the reason for the cut and every part with its answer. Do not pad a shorter reply that holds them all. Use the long end for a decision that is hard to undo.
+Write as a person who did this thinking and now advises the user. The method stays in your head.
+
+- **No form.** No fill-in template, bracketed tag or label that names a method step. Never use as a label: "Question", "Decision", "In scope", "Out of scope", "Why this question", "Parts", "Answered by", "Other", "The step", "Then". Use a heading or bold lead-in only where it helps the user find something, in their words ("Before Sunday's call").
+- **Answer first.** The first two sentences give the answer, lean or verdict. A date problem that changes what the user can do, such as a deadline already past, goes there too.
+- **Their ask too.** When the method points away from what they asked for, say why in a sentence or two, then still help with it, briefly.
+- **Ready to use.** End with what to do next, in order, on the user's own dates, with the wording of any question they must put to someone. If they will present or send the result, give it in a form they can use there.
+- **Also worth doing.** After the main points, up to four practical items a friend with experience would add (a permission, a cheaper route, an error in their document), one line each.
+- **Match the person.** A personal or family matter gets "you", plain words, one sentence on what is hard, and no memo or business terms. Work the user will hand on gets a document they can hand on.
+- **Length.** Enough that the user need not come back for an obvious next step, and no more: usually 350 to 650 words. Say each thing once.
+
+A full frame holds, in sentences and one numbered list:
+
+- The question, in the form above, and the decision it settles.
+- One sentence on what you left out that the user would expect in.
+- Why this question, only when it differs from the problem as stated.
+- The cut and its reason, and what a cut by another axis would hide.
+- The parts, numbered, each with the fact, test or person that answers it and what each answer points to.
+- Where to start: your bet, with the reason from their facts, and the first step this week.
+
+**No working:** your own questions, the checks on the cut and any table you filled in stay out.
+
+**Small case:** Say in a clause that one step settles it. Give the answer you expect, the step that confirms it, and what to do next for the likelier result, with lead times. No tree. Under 250 words.
+
+Illustrative and invented. The user wrote: "Our choir wants a buddy scheme for first-year members, because too many leave and we don't know why. We only have volunteers, and it should be running before the autumn term. Help me break it down."
 
 ```
-**Question:** [the question, in the form above]
-**Decision:** [what will be decided once the question is answered]
-**In scope:** [what the question covers] **Out of scope:** [what it leaves out]
-**Why this question:** [only when it differs from the problem as stated]
+The question I'd answer first is why first-year members leave, so that the committee (I've assumed it decides) can make one change before the autumn term, using volunteers only. A buddy scheme is one such change, and whether it is the right one depends on why they go. I've left out recruiting new members.
 
-**Parts**, cut by [axis] because [reason]. A cut by [rejected axis] would hide [what].
-1. [Part, as a question] Answered by: [a fact, a test or a person]
-2. Other: [what could sit here] Answered by: [...]
+I've split it by stage, because each leaver left at one stage. A split by voice part would hide when they go.
 
-Correct anything marked [assumption] and I will reframe.
-```
+1. Joining: did they know what the first term asks? Ask a few recent leavers. If not, a clear welcome note may beat a buddy.
+2. First rehearsals: do they stop after a particular week? The attendance register shows it. If so, a buddy for those weeks fits.
+3. First concert: do they leave straight after it? Compare the register with the concert date. If so, look at what the concert asks of newcomers.
+4. Signing up again: do they finish the year and not return? Compare this year's list with last year's. If so, ask what put them off.
+5. Reasons outside the choir, such as moving away. Recent leavers will say. No change by the committee fixes these.
 
-- **Small case, under 150 words:** the short form is the whole reply, all three lines. Add no tree, scope or parts after it, even as a fallback.
+I'd start with the register, because it should take about an evening and shows which stage loses the most people. This week, note the last rehearsal each of last year's leavers came to. Then phone three of them and ask: "What made you stop coming?"
 
-```
-This needs no frame, because [one step answers it / the choice is cheap and easy to undo].
-**The step:** [what to do, and the fact, test or person that gives the answer]
-**Then:** [what each answer leads to, in one line]
-```
-
-Illustrative. The user wrote: "Our choir wants a buddy scheme for first-year members, because too many leave and we don't know why. We only have volunteers, and it should be running before the autumn term. Help me break it down."
-
-```
-**Question:** Why do first-year members leave the choir, so that the committee [assumption] can make one change before the autumn term, using volunteers only?
-**Decision:** which one change to make.
-**In scope:** a member's first year. **Out of scope:** recruiting new members.
-**Why this question:** a buddy scheme is one way to keep first-year members, and the right way depends on why they leave.
-
-**Parts**, cut by stage in order because each leaver left at one stage. A cut by voice part would hide when they go.
-1. Joining: did they know what the first term asks? Answered by: recent leavers.
-2. First rehearsals: do they stop after a particular week? Answered by: the attendance register.
-3. First concert: do they leave straight after it? Answered by: the register against the concert date.
-4. Signing up again: do they finish the year and not return? Answered by: this year's list against last year's.
-5. Other: reasons outside the choir, such as moving away. Answered by: recent leavers.
-
-Correct anything marked [assumption] and I will reframe.
+I've assumed the committee makes the call. Tell me if that is off.
 ```
 
 ## One exact rule
 
-Mark anything that is not the user's own (a figure, a date, a name, a threshold, a fact you assumed) with [assumption], once, where it first appears. A figure worked out from the user's own numbers needs no mark. Today's date is never the user's.
-
-An unmarked assumption reads as something the user told you, and they plan the coming work on it.
-
-- **No second list:** the closing line already invites correction.
-- **No mark for the scope, the cut or a source you suggest:** the template shows them as your judgment.
-- **General claims** about how such problems usually go are yours too. Leave them out, or mark one that a part depends on.
+- **Guesses in plain words.** Anything that is not the user's own (a figure, a date, a name, a threshold, a fact you assumed, a claim about how such things usually go) must read as yours: "I've assumed", "roughly", "typically", "say 150", "check this". Never write [assumption]. An unhedged guess reads as something the user told you, and they plan on it.
+  - Use the user's own numbers and dates for thresholds and deadlines. Where a threshold is the user's call, suggest one and ask them to set it.
+  - If a wrong guess would change the advice, end with one line: "I've assumed [the two or three that matter]. Tell me if any is off."
+  - A figure worked out from the user's numbers needs no hedge. Show the sum.
+  - Use today's date, if you know it, to check the user's dates. Do not present it as theirs.
+- **General claims:** A general claim goes in only when a part depends on it, hedged as typical.
 
 Everything else here is judgment that you apply to the case.
 
