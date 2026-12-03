@@ -39,6 +39,7 @@ The version lives in `.claude-plugin/plugin.json`. Installed copies update only 
 - Every push to `main` that changes a file in `skills/` releases a new version automatically: the patch number goes up (1.0.0 to 1.0.1), the release gets fresh zips, and `CHANGELOG.md` gets an entry.
 - Before you push, write what changed under `## [Unreleased]` in `CHANGELOG.md`. Those lines become the release notes. If you leave it empty, the notes list the skills that changed.
 - For a bigger change, set the new version in `plugin.json` yourself in the same push (1.1.0 for a new feature, 2.0.0 for a change that breaks how people use a skill). The workflow releases that version as set.
+- After you push, wait for the Release run on the Actions tab to finish, then run `git pull`. The workflow commits the new version and CHANGELOG entry, so your copy is one commit behind until you pull.
 
 ## License of contributions
 
