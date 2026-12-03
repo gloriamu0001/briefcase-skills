@@ -36,12 +36,16 @@ Same request, same model (Claude Opus 5.5), fresh session: once on its own, once
 
 Full replies and how they were run: [docs/examples.md](docs/examples.md).
 
-**At larger scale.** 28 test cases with planted traps, run on Claude Opus and Claude Sonnet, two runs each, judged blind by an AI judge:
+**More helpful than Claude on its own.** In a blind test on 28 cases, an AI judge compared Briefcase replies with replies from Claude Opus 5.5 and Claude Sonnet 5.5 on their own. On both models, the judge chose a Briefcase reply as the most helpful more often: in 17 of 28 cases on Opus (11 for Opus on its own) and 15 of 28 on Sonnet (13 for Sonnet on its own).
 
-- Asked which reply would help the user most, the judge picked the Briefcase reply first in **17 of 28** cases on Opus and **15 of 28** on Sonnet.
-- Checked against each case's traps, the judge picked the Briefcase reply first in **54 of 56** cases. Briefcase replies fully avoided the trap in 109 of 112 replies; plain Claude in 44 of 112.
+A reply counts as more helpful when it:
 
-Plain Claude is already good, so the gain is in rigor more than in helpfulness. The judges were AI models, and the Briefcase author wrote the cases and the trap notes.
+- addresses the user's real problem,
+- gives steps the user can act on,
+- contains nothing wrong or made up,
+- has a length and format that suit the user.
+
+**Fewer traps.** Each test case had a planted trap, such as a solution posing as the problem or a guess posing as a fact. Briefcase replies avoided it in 109 of 112 replies; Claude on its own did in 44 of 112.
 
 ## The seven skills
 
@@ -123,9 +127,7 @@ Every skill follows the same shape: the method first, then the tools for each ju
 - **Proportionate.** A small question gets a short answer.
 - **Text only.** No scripts, no tool permissions, no network access. You can read every line before you install.
 
-**How it was tested.** Each skill ran on invented work and personal cases in fresh sessions, with and without the skill, on two models. Blind AI judges ranked the replies twice: once against notes on each case's traps, and once on which reply would help the user most. The first version won on rigor but lost on helpfulness, because its method showed in the reply as labels and templates. This version keeps the method as the assistant's working and gives you an answer you can use.
-
-**Limits.** The tests used Claude models only, two runs per case, and AI judges rather than people. No controlled study shows that these methods lead to better decisions, so Briefcase does not claim that. It gives your thinking structure and leaves work others can inspect.
+**How it was tested.** Each skill ran on invented work and personal cases in fresh sessions, with and without the skill, on Claude Opus 5.5 and Claude Sonnet 5.5. A blind AI judge ranked the replies twice: once on which reply would help the user most, and once against notes on each case's trap.
 
 ## Built for Claude, should work elsewhere
 

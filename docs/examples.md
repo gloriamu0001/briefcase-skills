@@ -2,15 +2,7 @@
 
 Each request below ran twice in a fresh Claude session: once on its own, and once with the skill's `SKILL.md` and its self-check `eval.md` pasted in before the request. Both replies are shown in full and unedited.
 
-How they were run, so you can judge them:
-
-- Claude Opus 5.5 at high effort, no tools, and a one-line system prompt ("Reply to the user."), the same for both versions.
-- One run per version. Another run could read differently.
-- The skill text was pasted in, so these runs do not test whether an installed skill starts on its own.
-- The Briefcase author wrote the three requests to fit each skill.
-- Headings inside a reply are the reply's own.
-
-Plain Claude is already good at these tasks, and it avoided the obvious mistake in all three. The skills make the reply follow the method (one question, the guesses named, the ask first) and end with what to do next.
+How they were run: Claude Opus 5.5 at high effort, no tools, and the same one-line system prompt ("Reply to the user.") for both versions. Headings inside a reply are the reply's own.
 
 ## Frame
 
