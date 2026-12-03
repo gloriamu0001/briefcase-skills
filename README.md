@@ -30,11 +30,18 @@ Same request, same model (Claude Opus 5.5), fresh session: once on its own, once
 
 | The request | Claude on its own | Claude with Briefcase |
 | --- | --- | --- |
-| **"My manager wants a plan to fix adoption of our HR assistant. Where do I start?"** | Diagnoses first and questions the headcount measure, then gives a table of five causes and fixes, a December timing push and a four-part plan (720 words) | `briefcase-frame`: the one question the plan must answer, tied to the manager's decision, split into five stages plus an "other" check, each with the data that answers it (489 words) |
-| **"Is our plan to launch a $29 paid tier and fund two hires from it ready?"** | "Not yet". Suggests a pre-order test and hiring only once revenue holds. Uses typical figures, such as 2–5% conversion, without marking them as estimates (453 words) | `briefcase-stress-test`: verdict "Revise". Quotes each line of the plan that rests on a guess, gives an early warning sign and a stop rule for each way it could fail, and marks its guessed numbers (607 words) |
-| **"Clean up this update to leadership"** (a delay and an $18k request buried at the end) | Leads with the news, as a memo with a summary section, headings, bullets and "[complete / on track]" placeholders (360 words) | `briefcase-communicate`: a plain email that opens with the approval request, with the delay in the next sentence (249 words) |
+| **"My manager wants a plan to fix adoption of our HR assistant. Where do I start?"** | Diagnoses first and questions the headcount measure, then gives a table of five causes and fixes, a December timing push and a four-part plan (720 words) | `briefcase-frame`: the one question to put to the manager, a check on the measure, five points where people drop off with how to check each, dated next steps and a note to send the manager (732 words) |
+| **"Is our plan to launch a $29 paid tier and fund two hires from it ready?"** | "Not yet". Suggests a pre-order test and hiring only once revenue holds. Uses typical figures, such as 2–5% conversion, without marking them as estimates (453 words) | `briefcase-stress-test`: keep the launch, cut the link between forecast and hires. Quotes each weak line, works out the 3% case, gives early warning signs, a hiring rule tied to break-even, an ordered plan, and the figures it assumed (752 words) |
+| **"Clean up this update to leadership"** (a delay and an $18k request buried at the end) | Leads with the news, as a memo with a summary section, headings, bullets and "[complete / on track]" placeholders (360 words) | `briefcase-communicate`: a plain email with the delay and the $18k in the first sentence and a yes-or-no question at the end, plus the two missing facts with ready wording (371 words) |
 
-Plain Claude is already good: it avoided the obvious mistake in all three cases, and on the paid-tier plan it reached the same two fixes. Briefcase changes the focus and discipline of the reply. Full replies and how they were run: [docs/examples.md](docs/examples.md).
+Full replies and how they were run: [docs/examples.md](docs/examples.md).
+
+**At larger scale.** 28 test cases with planted traps, run on Claude Opus and Claude Sonnet, two runs each, judged blind by an AI judge:
+
+- Asked which reply would help the user most, the judge picked the Briefcase reply first in **17 of 28** cases on Opus and **15 of 28** on Sonnet.
+- Checked against each case's traps, the judge picked the Briefcase reply first in **54 of 56** cases. Briefcase replies fully avoided the trap in 109 of 112 replies; plain Claude in 44 of 112.
+
+Plain Claude is already good, so the gain is in rigor more than in helpfulness. The judges were AI models, and the Briefcase author wrote the cases and the trap notes.
 
 ## The seven skills
 
@@ -109,16 +116,16 @@ Describe your situation the way you would to a colleague. The assistant picks th
 
 ## How it's built
 
-Every skill follows the same shape: the method first, then the tools for each judgment, an output template, and a short self-check (`eval.md`) the assistant runs before it answers.
+Every skill follows the same shape: the method first, then the tools for each judgment, the shape of a useful reply, and a short self-check (`eval.md`) the assistant runs before it answers.
 
 - **No personas.** No "you are a world-class consultant".
-- **No invented numbers.** Anything that is not yours is marked `[assumption]`.
+- **Guesses named, not stated as fact.** The reply ends with one line on what it assumed.
 - **Proportionate.** A small question gets a short answer.
 - **Text only.** No scripts, no tool permissions, no network access. You can read every line before you install.
 
-**How it was tested.** Each skill ran on invented work cases in fresh sessions that held only the skill. A blind AI judge ranked the replies against earlier versions of the skill and against a published consulting skill pack. Those rounds shaped the current versions.
+**How it was tested.** Each skill ran on invented work and personal cases in fresh sessions, with and without the skill, on two models. Blind AI judges ranked the replies twice: once against notes on each case's traps, and once on which reply would help the user most. The first version won on rigor but lost on helpfulness, because its method showed in the reply as labels and templates. This version keeps the method as the assistant's working and gives you an answer you can use.
 
-**Limits.** The tests used one model (Claude), a few runs per case and one judge per skill. No controlled study shows that these methods lead to better decisions, so Briefcase does not claim that. It gives your thinking structure and leaves work others can inspect.
+**Limits.** The tests used Claude models only, two runs per case, and AI judges rather than people. No controlled study shows that these methods lead to better decisions, so Briefcase does not claim that. It gives your thinking structure and leaves work others can inspect.
 
 ## Built for Claude, should work elsewhere
 

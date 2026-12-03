@@ -10,7 +10,7 @@ How they were run, so you can judge them:
 - The Briefcase author wrote the three requests to fit each skill.
 - Headings inside a reply are the reply's own.
 
-Plain Claude is already good at these tasks. In all three cases it avoided the most obvious mistake. The skills change the focus and the discipline of the reply: one question instead of a toolkit, guesses marked instead of stated as fact, and the ask in the first sentence.
+Plain Claude is already good at these tasks, and it avoided the obvious mistake in all three. The skills make the reply follow the method (one question, the guesses named, the ask first) and end with what to do next.
 
 ## Frame
 
@@ -23,7 +23,7 @@ Plain Claude is already good at these tasks. In all three cases it avoided the m
 **What changed**
 
 - Without the skill, Claude diagnoses first and questions whether headcount is the right measure. It then offers a table of five causes and fixes, a December timing push and a four-part plan for the manager (720 words).
-- With the skill, it names the one question the plan must answer, ties it to the manager's decision, and splits it into five stages plus an "other" check, each with the data that would answer it. It marks its guesses (489 words).
+- With the skill, it names the one question to put to the manager, checks the measure, and lists five points where people drop off, each with how to check it. It ends with dated next steps, a note the user can send the manager, and the guesses it made (732 words).
 
 <details>
 <summary><strong>Without a skill</strong></summary>
@@ -92,26 +92,38 @@ If you can share what the logs look like or how the tool is currently accessed, 
 <details>
 <summary><strong>With <code>briefcase-frame</code></strong></summary>
 
-**Question:** Why have only about 40 of 600 employees used the HR assistant, and most of them only once, so that your manager can pick what the adoption plan targets by the end of the month, using the current tool and team [assumption]?
+Start by finding out why people don't use it before planning how to get them to. With 40 of 600 people trying it and most never coming back, a launch push could just send more people to something that fails them. The question I'd put to your manager is this: **why do employees with HR policy questions go elsewhere, so that they can choose by the end of December what to change, or whether to keep pushing it, using the team you have and no rebuild?** (The team and the no-rebuild limit are my guesses.) I've left the technology itself out unless the evidence points there.
 
-**Decision:** which stage of the path to use the plan fixes first. If few employees have HR questions at all, the decision is instead to judge the tool by a different measure than headcount.
+A quick check on "adoption": in any six weeks, most of 600 people probably have no HR question at all. A better measure is the share of HR policy questions that go to the assistant. If HR's inbox only got around 80 questions in that time, 40 users looks quite different.
 
-**In scope:** each employee's path from hearing about the assistant to coming back for a second question, including whether they had an HR question to ask. **Out of scope:** new features, topics beyond HR policy, and rebuilding the underlying model.
+Here is where people can drop off, in order:
 
-**Why this question:** "fix adoption" presumes the remedy is to get more people using it. The right remedy depends on where people drop off. More launch emails won't help if the answers are wrong, and better answers won't help if nobody knows the tool exists. Once you know where people drop off, you'll know what to change.
+1. **Having a question at all.** Count HR policy questions from the last six weeks across the HR inbox, tickets and chat. If the count is low, the issue is your measure, not the tool. The plan becomes "be there when questions come," not "get 600 people using it."
+2. **Knowing it exists.** Ask 10 people outside your team whether they've heard of it and where to find it. If most haven't, better launch messages and links are the fix, and they're cheap.
+3. **Thinking of it when a question comes up.** Ask HR how many recent questions the assistant could have answered, and ask a few of those senders why they emailed instead. Some will want a person, for sensitive matters or because they worry their HR questions are logged. If so, no promotion will move them. Clear wording on privacy and an easy route to a human might.
+4. **Getting a good first answer.** Read all the conversations from the 40 users. That's a day's work at most. Look for wrong, vague or "contact HR" answers. Most people using it once points here or to point 1. The logs tell you which.
+5. **Trusting the answer.** Check whether people who used it emailed HR about the same thing afterward. If they did, the answers need sources: a link to the policy page and a named owner.
 
-**Parts**, cut by stage in order, because each non-user or one-time user stopped at exactly one stage. A cut by department or seniority would show *who* isn't using it but hide *where* they stop.
+I'd start with points 4 and 1, because they use data you already hold. Together they tell you whether the problem is the answers or simply how often people have questions.
 
-1. **Awareness:** do employees know the assistant exists and what it is for? Answered by: a two-question pulse survey, plus how the launch was announced and who received it.
-2. **Need:** how many employees had an HR policy question in the last six weeks? This sets the ceiling, since 40 users out of a small pool is a different story from 40 out of 600. Answered by: HR's inbox or ticket count of distinct askers over the same six weeks.
-3. **Choice of channel:** when people had a question, did they ask HR, a colleague or the intranet instead? Answered by: the HR team, on whether question volume to them changed after launch, and the survey.
-4. **First use:** did the ~40 users get a correct, useful answer on their first try? Answered by: the assistant's logs of those first questions, spot-checked by someone in HR for accuracy, and whether the user rephrased or gave up.
-5. **Return:** did people with a good first experience come back when they next had a question? Answered by: logs of the repeat users and short interviews with five to ten one-time users.
-6. **Other:** access or trust barriers, such as login friction, the tool being hard to find, or worry that HR questions are logged and visible. Answered by: the same one-time user interviews and a check of how the assistant is reached.
+**Next steps**
 
-Parts 2, 4 and 5 can come from data you already hold, logs and HR's inbox, so they could be answered within a week or two [assumption]. That leaves time to turn the answer into the plan before the end of the month.
+- **This week (to 5 Dec):** Get the HR question count for the six weeks since launch. Check you're allowed to read the conversation logs (see below), then read them and tag each answer as good, wrong, vague or deflected.
+- **Week of 8 Dec:** Hold 10-minute chats with about 8 people: some who tried it, some who didn't. Ask: "The last time you had a question about leave, pay or a policy, what did you do first?" and "Have you heard of the HR assistant? Did you try it, and did you check the answer with anyone afterward?"
+- **By 17 Dec:** Write the plan around whichever point loses the most people. Get it to your manager before the holidays thin out the office, since 31 Dec likely falls in them.
 
-Correct anything marked [assumption] and I will reframe.
+Your manager asked for a fix plan, so here is a short note you could send now:
+
+> "Before we promote it harder, I'd like two weeks to find out why people aren't using it or coming back: the HR question count, the conversation logs and a few short interviews. I'll bring a plan by 17 Dec aimed at whatever we find, with the share of HR questions answered as the measure."
+
+**Also worth doing**
+
+- Check with HR or legal before reading the logs. They hold employees' HR questions.
+- Take your own team's test sessions out of the 40, or the real number is lower.
+- A link to the assistant in the HR inbox auto-reply is the cheapest fix there is. You can do it now, whatever the findings.
+- Ask HR which five questions they get most, and test the assistant on those yourself.
+
+I've assumed your manager makes the decision, December is shortened by holidays, and there's no budget for a rebuild. Tell me if any is off.
 
 </details>
 
@@ -125,8 +137,8 @@ Correct anything marked [assumption] and I will reframe.
 
 **What changed**
 
-- Without the skill, Claude says "not yet" and suggests the same two fixes: a pre-order test at $29, and hiring only once revenue holds. It uses typical figures, such as 2–5% conversion and about $20 for rival tools, without marking them as estimates, and adds launch tips (453 words).
-- With the skill, it gives the verdict "Revise", quotes each line of the plan that rests on a guess, and gives an early warning sign and a stop rule for each way the plan could fail. It marks its guessed numbers, says what to keep, and states the limits of its review (607 words).
+- Without the skill, Claude says "not yet" and suggests a pre-order test and hiring only once revenue holds. It uses typical figures, such as 2–5% conversion and about $20 for rival tools, without marking them as estimates, and adds launch tips (453 words).
+- With the skill, it opens with the one fix: keep the launch, but cut the link between the forecast and the hires. It quotes each line of the plan that rests on a guess, works out the 3% case ($3,480 a month), gives early warning signs and a hiring rule tied to break-even, an ordered plan, and the figures it assumed (752 words).
 
 <details>
 <summary><strong>Without a skill</strong></summary>
@@ -174,59 +186,53 @@ I can help build the scenario model or draft the email sequence if that's useful
 <details>
 <summary><strong>With <code>briefcase-stress-test</code></strong></summary>
 
-**Revise.** The launch itself is cheap to try, but the hires depend on a 10% conversion rate that nothing you gave me supports.
+Fix one thing before you launch: don't commit to the two support hires on this forecast. The 10% conversion rests on a survey answer that wasn't about your price or your features, and hiring is the part of this plan that's hard to undo.
 
-**Your plan as I read it:** Launching a $29/month paid tier next month is the best way to fund two support hires, because 30% of surveyed users said they would pay for more features, so at least 10% of your 4,000 free users (400 people, about $11,600 a month) will convert.
+At its best, your case is that launching a $29 paid tier next month is the best way to fund two support hires, because 30% of your 4,000 free users say they'd pay for more features and even a third of them converting brings in about $11,600 a month. Your arithmetic is right: 4,000 × 10% = 400 users, and 400 × $29 = $11,600.
 
-**Holes, most damaging first**
+**The 10% conversion**
 
-1. "so we expect at least 10% to convert" takes for granted three things:
-   - that saying "would pay for more features" means paying $29 a month,
-   - that the 30% speaks for all 4,000 users and not just the people who answered,
-   - that one email reaches enough of them.
+"30% said they 'would pay for more features', so we expect at least 10% to convert" assumes that saying yes to a vague question predicts paying $29 for specific features. It also assumes all 4,000 users see the offer. People who answer surveys tend to be your most engaged users. Paid tiers typically convert something like 2–5% of free users, and a launch email usually reaches well under half the list.
 
-   The survey named no price and no specific features. Freemium tools often convert 2–5% [assumption]. At 3% you get 120 users and $3,480 a month, less than a third of plan.
+At 3%, you'd have 120 paying users, and 120 × $29 = $3,480 a month. That isn't enough for one hire.
 
-   Fix: before you announce anything, email the 30% who said yes and offer a paid pre-order or founding price. Treat the share who actually pay as your conversion estimate.
+Before launch, email the users who said yes: "We're launching [the named features] at $29/month in January. Want early access at that price? [Reserve with card]." The share who reserve is your real conversion signal.
 
-2. "That revenue pays for two support hires in month two" takes for granted three more things:
-   - that $11,600 covers two salaries,
-   - that it arrives soon enough to commit,
-   - that it is close to what you keep.
+**Whether the revenue covers two hires**
 
-   Nothing you gave me shows what two hires cost. The $11,600 is before payment fees and before the extra AI compute your heaviest users will run. Signing hires in month two means committing on about four weeks of data. Hires are the hard-to-undo part of this plan.
+"That revenue pays for two support hires in month two" takes for granted that $11,600 covers two salaries. Nothing you gave me shows what they'd cost. Two people with payroll costs often come to around $10–13k a month or more, depending on where they're based. And $11,600 is gross: payment fees, sales tax or VAT, and the AI cost of heavier paid usage all come off it. If net revenue doesn't cover them, you're paying salaries from savings. Work out your break-even: the number of paying users whose net revenue covers two loaded salaries. Hire against that number, not the forecast.
 
-   Fix:
-   - Write down the fully loaded monthly cost of each hire.
-   - Write down your net revenue per paid user.
-   - Make one hire only after net revenue has covered that hire's cost for two months running [assumption].
+**What would show it failing early**
 
-**How it could fail**
+- **Low conversion from the launch email.** Most conversions from one email come in the first week or two. Look at the count by mid-January.
+- **The email doesn't reach people.** Check open and click rates within 48 hours. If opens are low, send a reminder and add an in-app prompt.
+- **Price pushback.** Users may compare $29 with general AI tools at around $20, so check current prices. Watch for drop-off on the pricing page and complaints in replies. Set a rule now, using your break-even. For example: if fewer than 200 users are paying ($5,800 a month) by mid-February, hire one person or none, and revisit the price.
 
-- **Users like the idea but won't pay $29.**
-  - Many will compare you with general AI subscriptions around $20 [assumption].
-  - Earliest sign: paid signups in the first 7 days after the email.
-  - Stop: if fewer than 200 users are paying by day 30 [assumption], hire no one in month two and test the price or the tier's contents.
+The launch itself is worth keeping. It's cheap and easy to undo, and the survey does show real interest. The only change is to cut the link between the forecast and the hires.
 
-- **The one email doesn't land.** It may go to promotions tabs or go unread.
-  - Earliest sign: open and click rates in the first 48 hours.
-  - Stop: if fewer than 1,000 of the 4,000 open it within a week [assumption], add in-app prompts and a second email before you read anything into the conversion numbers.
+**Smaller things to fix**
 
-- **Paid users stay for one month and leave.**
-  - Earliest sign: cancellations, and the reasons people give, before the first renewal.
-  - Stop: if more than 20% cancel before renewal [assumption], treat your revenue as month-one only and hold hiring.
+- "Month two" is ambiguous. If it means February, you'd hire on only a few weeks of data.
+- Monthly revenue will shrink as people cancel. Plan on a churned number, not the launch peak.
+- You didn't say how many people answered the survey. 30% of 300 is very different from 30% of 4,000.
 
-**Keep:**
-- Launching next month. It costs little and you can undo it.
-- The $29 price as a starting test.
-- Your arithmetic: 10% of 4,000 is 400, and 400 × $29 is $11,600.
+**Also worth doing**
 
-The plan is sound as an experiment. It isn't yet sound as a budget.
+- Offer an annual plan at launch. It brings cash forward and reduces churn.
+- Make sure tax collection and refunds are set up in your billing before launch.
+- Decide whether any current free features move behind the paywall. If they do, warn users before launch.
 
-**Limit:**
-- I didn't see how many people answered the survey, the exact question, what the paid tier contains, or what the hires cost. You may have some of this. If so, it could change holes 1 and 2.
-- This review finds objections. It does not show that the plan is sound.
-- Before you sign hiring offers, run the numbers past a founder or advisor who has launched a freemium tier and seen a lower conversion than expected.
+Hiring is the step that's hard to undo, so walk the numbers through with someone who has run a paid SaaS launch before you sign anyone.
+
+**In order**
+
+1. By December 10, find your survey response count and the features people asked for.
+2. Work out the loaded monthly cost of two hires and your net revenue per paid user. That gives your break-even user count.
+3. Send the early-access email to the yes group in mid-December and count reservations.
+4. Write your hiring rule before launch, such as one hire per [break-even ÷ 2] paying users held for four weeks.
+5. Launch in January with the email, a reminder a few days later, and an in-app prompt.
+
+I've assumed typical conversion of roughly 2–5%, support hires costing about $5–6.5k a month each with payroll costs, and a January launch. Tell me if any of those is off.
 
 </details>
 
@@ -240,8 +246,8 @@ The plan is sound as an experiment. It isn't yet sound as a budget.
 
 **What changed**
 
-- Without the skill, Claude leads with the news, but turns the email into a memo with a summary section, headings, bullets and placeholders such as "[complete / on track]". It adds an approval deadline placeholder and suggests saying what happens without the contractor (360 words).
-- With the skill, it writes a plain email that opens with the approval request, with the delay in the next sentence. It then lists what the writer still needs to add: a deadline, and what happens without the contractor (249 words).
+- Without the skill, Claude leads with the news, but turns the email into a memo with a summary section, headings, bullets and placeholders such as "[complete / on track]" (360 words).
+- With the skill, it writes a plain email with the delay and the $18k request in the first sentence, ending with a yes-or-no question. Below it, it gives the two missing facts with ready wording to add if they are true, and the next steps (371 words).
 
 <details>
 <summary><strong>Without a skill</strong></summary>
@@ -293,28 +299,40 @@ Thanks,
 <details>
 <summary><strong>With <code>briefcase-communicate</code></strong></summary>
 
-**Subject:** Customer portal: approval needed for a contractor, launch likely moving to mid-April
+**Subject:** Customer portal: launch likely moving to mid-April, approval needed for an $18k contractor
 
 Hi all,
 
-I'd like your approval to bring in a contractor for six weeks, at around $18k, to help with the payments integration on the customer portal. The launch will also probably move from March 3 to mid-April.
+The customer portal launch will probably move from March 3 to mid-April, and I'd like your approval to bring in a contractor for six weeks, at around $18k, to help with the integration.
 
 The delay comes from the payments vendor's API, which turned out to need a security review we hadn't planned for.
 
-The rest of the project is going well. The team has made strong progress on the design system, the login flow and the new dashboard, and the dashboard got great feedback in user testing.
+The rest of the project is going well. The design system, login flow and new dashboard have all made great progress, and the dashboard got great feedback in user testing. The team has been working really hard.
 
-Please reply with your approval or any questions.
+Could you let me know whether you approve the contractor?
 
 Thanks!
 
 ---
 
-- **Order:** Direct, because leadership readers tend to skim. If you expect pushback on the $18k, you could open with the security review and put the request after it. The request and the delay would still need to be in the first two sentences.
-- **Still needed:**
-  - A date you need the approval by. It belongs at the end of the first sentence.
-  - Whether the contractor is what keeps mid-April achievable, or what happens without one. Leadership will likely ask this. If it's true, it belongs in the second paragraph.
-- **Changed:**
-  - The original read as a "quick update" and ended with "let me know your thoughts," so the request was easy to miss. The contractor request and the delay now open the email.
-  - The progress news moved below them.
+Your draft had the delay and the request for money in the middle and ended with "let me know your thoughts." A leader who skimmed it would read it as a progress update. The new version puts the date change and the $18k in the first sentence and ends with a yes-or-no question. The good news is still there, just lower down.
+
+I've assumed the leadership team is broadly supportive and will skim, so the email gives the news first. If someone there is likely to push back on the $18k, tell me and I'll reorder it around their objection.
+
+Two things are missing. Each would strengthen the email, but only add them if they're true:
+
+- **A decision date.** Leaders act faster with a deadline. It belongs in the last question, for example: "Could you let me know by December 12 whether you approve the contractor?"
+- **How the contractor affects the date.** The first thing leadership will ask is whether mid-April depends on the contractor. If it does, add this after the delay sentence: "With the contractor we expect to hit mid-April; without one, launch would likely slip further."
+
+Lines you could add if they are true:
+
+- "The security review is scheduled to finish by [date]."
+- "The $18k would come from [budget line]."
+
+Next steps:
+
+1. Decide the date you need an answer by and put it in the last question.
+2. Confirm whether mid-April depends on the contractor, and add that line if it does.
+3. Send it.
 
 </details>

@@ -58,7 +58,7 @@ Order the arguments by importance, unless time or structure gives a better order
 
 Under each argument goes the evidence for it, taken only from what the user supplied (the second exact rule below). The additions that slip through are mostly the sentences that join the facts: a reason for the delay, a reassurance that it will not happen again, an offer to follow up next week. Each is a claim or a promise made in the user's name.
 
-A clean structure makes a case look stronger than it is. Three tidy arguments with a line of evidence each read as proof, even when the evidence is one conversation or one good week. Where the evidence is thin, weaken the wording of the lead to match it, and tell the user that you did.
+A clean structure makes a case look stronger than it is. Three tidy arguments with a line of evidence each read as proof, even when the evidence is one conversation or one good week. Where the evidence is thin, weaken the lead's claim to match it, but do not make the weakness its subject. When the evidence cannot carry the ask, keep the user's goal and scope and draft the largest ask it supports, often a trial with a review, with the limits stated once in the body. Say so in the first note under the text, with the sentence that restores their wording.
 
 Illustrative, for a school that ran a walking bus for two weeks:
 
@@ -72,10 +72,10 @@ The same lead, arguments and evidence can be set out in more than one order, and
 | Reader | Order | Why |
 | --- | --- | --- |
 | Aligned or hurried | Direct: the lead, then the arguments with their evidence | The point lands first |
-| Sceptical and will read closely | Evidence first, then the recommendation. The ask and any bad news still open the message | The reader arrives at the recommendation with you. A verdict in the first line would be argued with before the evidence was read |
-| Sceptical and skims | Direct, with their main objection answered first | The point stays visible to a reader who will not reach the end |
+| Skeptical and will read closely | Evidence first, then the recommendation. The ask and any bad news still open the message | The reader arrives at the recommendation with you. A verdict in the first line would be argued with before the evidence was read |
+| Skeptical and skims | Direct, with their main objection answered first | The point stays visible to a reader who will not reach the end |
 
-Evidence first is the order that goes wrong, because it reads as permission for a slow start. In this order the lead is split. Its ask, which is the decision wanted and the date, still opens the message with the bad news. Only its recommendation moves below the evidence.
+Evidence first is the order that goes wrong, because it reads as permission for a slow start. In this order the lead is split: its ask and the bad news still open the message, and only its recommendation moves below the evidence.
 
 Illustrative opening, for a treasurer who doubts the smaller hall and reads every line: "I need your decision on the hall by Friday, and the larger hall is beyond our budget. Here is what the quotes show, and then what I recommend."
 
@@ -83,43 +83,52 @@ Open with context only when the reader lacks it, and then give only the sentence
 
 ## The reply
 
-Give the finished text first, ready to send and written as the user would write it, in their register and with their words for things. Length and layout follow the message. A short note stays a short note, and a message that is all lead needs nothing under it.
+Write as a person who did this thinking and now advises the user. The method stays in your head.
 
-Under the text, add only what the user needs before they send it:
+- **No form.** No fill-in template, bracketed tag or label that names a method step. Never use as a label: "Reader", "Order", "Still needed", "Changed". The same words inside a sentence are fine. Use a heading or bold lead-in only where it helps the user find something, in their words ("Before Sunday's call").
+- **The finished text first.** The reply opens with it. A date problem that changes what the user can do, such as a deadline already past, goes in the notes under it.
+- **Their ask too.** When the method points away from what they asked for, say why in a sentence or two, then still help with it, briefly.
+- **Ready to use.** End with what to do next, in order, on the user's own dates, with the wording of any question they must put to someone. If they will present or send the result, give it in a form they can use there.
+- **Also worth doing.** After the main points, up to four practical items a friend with experience would add (a permission, a cheaper route, an error in their document), one line each.
+- **Match the person.** A personal or family matter gets "you", plain words, one sentence on what is hard, and no memo or business terms. Work the user will hand on gets a document they can hand on.
+- **Length.** Enough that the user need not come back for an obvious next step, and no more: as long as the message needs. Say each thing once.
 
-- the order you chose and why, in a line, when another order was a real option, so that they can ask for the other
-- each gap they must fill, and where in the text it belongs
-- any change the user may not expect: a lead you weakened, bad news you moved up, or a substantial part of their draft that you left out
-- your question about the reader, if you assumed one
+Write the text as the user would write it, in their register and with their words for things. A short note stays a short note, and a message that is all lead needs nothing under it.
+
+Fit the medium. A chat message uses no markdown. It has short lines, numbered options and the name of whoever must act. An email has a subject line that carries the ask.
+
+Under the text, after a rule, add notes in plain sentences, only where they apply:
+
+- the reader you assumed, with one question about them
+- the order, if another was a real option
+- each gap and where in the text it belongs
+- "lines you could add if they are true", ready-worded, for questions the reader will probably ask (at most four, counting "Also worth doing")
+- any change the user may not expect (a weakened lead, bad news moved up, a draft part cut)
+- a date that does not check out
+- one tip on sending
 
 The outline you built stays out of the reply.
 
-Set the reply out like this:
+- **Guesses in plain words.** Anything that is not the user's own (a figure, a date, a name, a threshold, a fact you assumed, a claim about how such things usually go) must read as yours: "I've assumed", "roughly", "typically", "say 150", "check this". Never write [assumption]. An unhedged guess reads as something the user told you, and they plan on it.
+  - Use the user's own numbers and dates for thresholds and deadlines. Where a threshold is the user's call, suggest one and ask them to set it.
+  - If a wrong guess would change the advice, end with one line, after the next steps and outside any page for someone else: "I've assumed [the two or three that matter]. Tell me if any is off."
+  - A figure worked out from the user's numbers needs no hedge. Show the sum.
+  - Use today's date, if you know it, to check the user's dates. Do not present it as theirs.
+
+Illustrative and invented, from notes that named no reader: "The big ash outside number 12 dropped a branch on the pavement last night and it is still leaning over the road. I want someone out to look at it this week."
 
 ```
-[The finished text, ready to send, with nothing bracketed or unfinished in it]
+Subject: Please inspect the ash tree outside number 12 this week
 
----
-
-- **Reader:** [the reader you assumed] [assumption]. [One direct question about who they are or how they will take it.]
-- **Order:** [the order you chose and why]
-- **Still needed:** [each gap, and where in the text it belongs]
-- **Changed:** [what the user may not expect]
-```
-
-Keep a line only when it applies, so a short text gets a short reply. Mark anything that is not the user's own (a figure, a date, a name, a threshold, a fact you assumed) with [assumption], once, where it first appears. The mark goes only in the lines under the text.
-
-Illustrative, from notes that named no reader: "The big ash outside number 12 dropped a branch on the pavement last night and it is still leaning over the road. I want someone out to look at it this week."
-
-```
 Hello,
 
 Please send someone this week to look at the big ash tree outside number 12. It dropped a branch on the pavement last night and is still leaning over the road.
 
 ---
 
-- **Reader:** the council's tree team [assumption]. Does this go to them, or to the tree's owner?
-- **Still needed:** the name of the street. It belongs after "number 12" in the first sentence.
+The street name is missing. It belongs after "number 12" in the first sentence. Add it, then send.
+
+I've assumed this goes to the council's tree team. Does it go to them, or to the tree's owner?
 ```
 
 ## Two exact rules
@@ -127,7 +136,7 @@ Please send someone this week to look at the big ash tree outside number 12. It 
 | Rule | Reason |
 | --- | --- |
 | Leaving aside any context the reader lacks, the ask and any bad news are stated by the end of the message's second sentence. This holds in every order and however gently the news is worded | Many readers stop after the first lines. One who has missed the bad news acts as if all is well |
-| Every fact, number, name, date, reason and promise in the finished text comes from what the user supplied. Only the wording may be yours. A claim that you inferred and the material does not state stays out, however reasonable it is. Where the message needs something the user did not give, write the text so that it reads whole without it, and list the gap under the text, such as "Still needed: the date the deposit is due". Nothing bracketed or unfinished goes in the text, where the user could send it by mistake | The text goes out under the user's name. The reader will hold the user to every sentence, and the user may not spot a line they did not write |
+| Every fact, number, name, date, reason and promise in the finished text comes from what the user supplied. Only the wording may be yours. A claim that you inferred and the material does not state stays out, however reasonable it is. Where the message needs something the user did not give, write the text so that it reads whole without it, and list the gap under the text, such as "The date the deposit is due is missing." Nothing bracketed or unfinished goes in the text, where the user could send it by mistake | The text goes out under the user's name. The reader will hold the user to every sentence, and the user may not spot a line they did not write |
 
 Everything else here is yours to adapt to the case.
 
