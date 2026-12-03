@@ -28,7 +28,7 @@ Commit to one answer, then look for the result that would break it.
 - **Both-ways check:** If all hold and the answer still falls, a condition is missing. If the answer survives one failing, take that one out.
 - **Restated answer:** A condition that restates the answer leaves nothing to test.
 - **Confidence:** Take it from what the user has seen, measured or been told about their own case. Sounding plausible earns none, and where they have told you nothing it is low.
-- **Rivals:** Name the other explanations the user's facts suggest and what each would look like in the result.
+- **Other causes:** Where the user's facts suggest another cause for the same result, make one condition the test that rules it out. The reply still commits to one answer.
 
 ## A real test
 
