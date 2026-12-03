@@ -1,5 +1,6 @@
 {
   "name": "consultant-kit",
+  "displayName": "Consultant's Problem-Solving Kit",
   "description": "Seven problem-solving moves from consulting practice: frame a problem, prioritize, test a hypothesis, synthesize notes, stress-test a plan, write a decision memo, and write a clear message.",
   "author": {
     "name": "gloriamu0001",
@@ -17,5 +18,8 @@
     "strategy"
   ],
   "version": "1.0.0",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://github.com/gloriamu0001/consultant-kit/blob/main/docs/privacy.md",
+  "documentationUrl": "https://github.com/gloriamu0001/consultant-kit/blob/main/docs/getting-started.md",
+  "supportUrl": "https://github.com/gloriamu0001/consultant-kit/issues/new/choose"
 }
