@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="docs/social-preview.png" alt="Consultant's Problem-Solving Kit: seven problem-solving moves from consulting practice, as skills for your AI assistant" width="100%">
-
 # Consultant's Problem-Solving Kit
 
 **Seven problem-solving moves from consulting practice, packaged as skills for your AI assistant.**
@@ -15,6 +13,8 @@ Use them to frame the real question, decide what to skip, test a hunch, find wha
 [![Security scan](https://github.com/gloriamu0001/consultant-kit/actions/workflows/scan.yml/badge.svg)](https://github.com/gloriamu0001/consultant-kit/actions/workflows/scan.yml)
 
 [The seven skills](#the-seven-skills) · [See the difference](#see-the-difference) · [Install](#install) · [Never used a terminal? Start here](docs/getting-started.md)
+
+<img src="docs/social-preview.png" alt="Consultant's Problem-Solving Kit: seven problem-solving moves from consulting practice, as skills for your AI assistant" width="100%">
 
 </div>
 
