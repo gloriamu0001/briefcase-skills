@@ -1,0 +1,12 @@
+{
+  "name": "briefcase",
+  "description": "Seven problem-solving moves from consulting practice: frame a problem, prioritize, test a hypothesis, synthesize notes, stress-test a plan, write a decision memo, and write a clear message.",
+  "author": {
+    "name": "gloriamu0001",
+    "url": "https://github.com/gloriamu0001"
+  },
+  "homepage": "https://gloriamu0001.github.io/briefcase-skills/",
+  "repository": "https://github.com/gloriamu0001/briefcase-skills",
+  "license": "CC-BY-SA-4.0",
+  "keywords": ["problem-solving", "consulting", "decision-making", "writing", "prioritization", "strategy"]
+}

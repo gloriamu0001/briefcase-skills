@@ -11,22 +11,8 @@
     {
       "name": "briefcase",
       "source": "./",
-      "strict": false,
       "description": "All seven Briefcase skills: frame a problem, prioritize, test a hypothesis, synthesize notes, stress-test a plan, write a decision memo, and write a clear message.",
-      "license": "CC-BY-SA-4.0",
-      "homepage": "https://github.com/gloriamu0001/briefcase-skills",
-      "repository": "https://github.com/gloriamu0001/briefcase-skills",
-      "keywords": ["problem-solving", "consulting", "decision-making", "writing", "prioritization", "strategy"],
-      "category": "productivity",
-      "skills": [
-        "./skills/briefcase-frame",
-        "./skills/briefcase-prioritize",
-        "./skills/briefcase-test-hypotheses",
-        "./skills/briefcase-synthesize",
-        "./skills/briefcase-stress-test",
-        "./skills/briefcase-decide",
-        "./skills/briefcase-communicate"
-      ]
+      "category": "productivity"
     }
   ]
 }
